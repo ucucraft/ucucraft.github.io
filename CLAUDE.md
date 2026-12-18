@@ -7,3 +7,5 @@ To add a page, put a Markdown file in `docs/` and list it in `nav`.
 Keep the wiki in step with the models: after any model, item or ship change is pushed to its repo, run `gh workflow run wiki.yml -R ucucraft/ucucraft.github.io` and confirm the run passes with `gh run watch`. The hourly run would catch it anyway.
 
 [Plugin conventions](https://github.com/ucucraft/ucucraft-map/blob/main/CONVENTIONS.md) · [Workspace map](https://github.com/ucucraft/ucucraft-map/blob/main/WORKSPACE_MAP.md)
+
+- Known bugs and what is still to test live in [TESTING.md](TESTING.md), one GitHub issue per entry. Add an entry when you find a bug or leave something untested, then run `scripts/sync_issues.py` from ucucraft/.github to open its issue.
