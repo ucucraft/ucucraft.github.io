@@ -36,7 +36,7 @@ The wiki of UCUCraft, a Minecraft server on an archipelago with its own seasons,
 
 - [People and countries](mechanics/index.md#people-and-countries)
 
-    Countries, skills and professions, combat rules, help
+    Logging in, countries, skills and professions, combat rules, help
 
 - [Creatures and the sea](mechanics/index.md#creatures-and-the-sea)
 

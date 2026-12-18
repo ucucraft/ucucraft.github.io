@@ -50,6 +50,10 @@ The rules and systems of the Sundered Sea, one page each. These pages are placeh
 
 <div class="mech-list" markdown>
 
+- [Logging in](logging-in.md)
+
+    Registering, linking Telegram and the three ways to log in
+
 - [Countries](countries.md)
 
     Claims, diplomacy, shared vaults and eras
