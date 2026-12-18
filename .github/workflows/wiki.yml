@@ -1,0 +1,81 @@
+# Builds the wiki from the model sources and publishes it on GitHub Pages.
+# Every model is drawn in ucucraft-mobs/art; art/wiki.py turns them into the pages.
+# Runs on demand (gh workflow run wiki.yml), on pushes here, and hourly, when it rebuilds
+# only if one of the source repos has moved since the live build (build.json).
+name: Wiki
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  repository_dispatch:
+    types: [models]
+  schedule:
+    - cron: '23 * * * *'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  SOURCES: ucucraft-mobs ucucraft-items ucucraft-weather ucucraft-farming
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      stale: ${{ steps.compare.outputs.stale }}
+    steps:
+      - id: compare
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "stale=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          live=$(curl -fsS https://ucucraft.github.io/build.json || echo '{}')
+          stale=0
+          for repo in $SOURCES; do
+            head=$(git ls-remote "https://github.com/ucucraft/$repo.git" HEAD | cut -f1)
+            was=$(echo "$live" | jq -r --arg r "$repo" '.sources[$r] // ""')
+            if [ "$head" != "$was" ]; then echo "$repo moved: ${was:-none} -> $head"; stale=1; fi
+          done
+          echo "stale=$stale" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: check
+    if: needs.check.outputs.stale == '1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: site}
+      - uses: actions/checkout@v4
+        with: {repository: ucucraft/ucucraft-mobs, path: repos/ucucraft-mobs}
+      - uses: actions/checkout@v4
+        with: {repository: ucucraft/ucucraft-items, path: repos/ucucraft-items, sparse-checkout: src/main/resources}
+      - uses: actions/checkout@v4
+        with: {repository: ucucraft/ucucraft-weather, path: repos/ucucraft-weather, sparse-checkout: src/main/resources}
+      - uses: actions/checkout@v4
+        with: {repository: ucucraft/ucucraft-farming, path: repos/ucucraft-farming, sparse-checkout: src/main/resources}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+          cache: pip
+          cache-dependency-path: repos/ucucraft-mobs/art/requirements.txt
+      - run: pip install -r repos/ucucraft-mobs/art/requirements.txt
+      - run: python repos/ucucraft-mobs/art/wiki.py --repos repos --out _site
+      - name: Add the pages kept in this repo
+        run: if [ -d site/pages ]; then cp -R site/pages/. _site/; fi
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: _site}
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
