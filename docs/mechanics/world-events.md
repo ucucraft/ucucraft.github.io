@@ -17,4 +17,3 @@ Now and then the world turns: eclipses, blood moons, volcanic eruptions, tsunami
 - [Weather finds](../items/finds/index.md)
 - [Event creatures](../creatures/events/index.md)
 - Source: [ucucraft-weather](https://github.com/ucucraft/ucucraft-weather)
-- Source: [ucucraft-worldevents](https://github.com/ucucraft/ucucraft-worldevents)
