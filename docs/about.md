@@ -14,3 +14,7 @@ The [wiki workflow](https://github.com/ucucraft/ucucraft.github.io/blob/main/.gi
 ## Writing pages
 
 Pages that are not generated from the models are Markdown files in [`docs/`](https://github.com/ucucraft/ucucraft.github.io/tree/main/docs) of the wiki repo, like this one. Add a file there and list it in `nav` in `zensical.toml`. The site is built with [Zensical](https://zensical.org), so its Markdown features (admonitions, tables, tabs, grids) are available.
+
+## Working on the server
+
+The code for every plugin is in the [UCUCraft organization](https://github.com/ucucraft) on GitHub. The [navigation page](https://github.com/ucucraft/.github/blob/main/NAVIGATION.md) says which repo owns which part of the game and lists every document across them.
