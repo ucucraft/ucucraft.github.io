@@ -1,0 +1,94 @@
+# UCUCraft wiki. Built by .github/workflows/wiki.yml: ucucraft-mobs/art/wiki.py copies docs/ from here,
+# adds a page for every model and replaces the "# models" line below with their menu, then Zensical builds it.
+[project]
+site_name = "UCUCraft wiki"
+site_url = "https://ucucraft.github.io/"
+site_description = "The UCUCraft Minecraft server wiki: every custom creature, pirate ship and item on the Sundered Sea as a 3D model you can turn in your browser."
+repo_url = "https://github.com/ucucraft/ucucraft.github.io"
+repo_name = "ucucraft.github.io"
+edit_uri = "edit/main/docs/"
+copyright = "UCUCraft · Models drawn in <a href=\"https://github.com/ucucraft/ucucraft-mobs/tree/main/art\">ucucraft-mobs</a>"
+extra_css = ["stylesheets/extra.css", "stylesheets/models.css"]
+extra_javascript = ["javascripts/models.js"]
+
+nav = [
+  { "Home" = "index.md" },
+  # models
+  { "About this wiki" = "about.md" },
+]
+
+[project.theme]
+variant = "classic"
+language = "en"
+features = [
+  "content.code.copy",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.progress",
+  "navigation.path",
+  "navigation.prune",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[project.theme.font]
+text = "Inter"
+code = "JetBrains Mono"
+
+[project.theme.icon]
+logo = "lucide/sailboat"
+repo = "fontawesome/brands/github"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/ucucraft"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.betterem = {}
+pymdownx.details = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true
+pymdownx.tasklist.custom_checkbox = true

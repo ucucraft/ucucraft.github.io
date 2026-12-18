@@ -1,0 +1,74 @@
+/* UCUCraft wiki brand: deep sea teal and pirate gold on warm paper, pixel lettering for the site name. */
+@import url("https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&display=swap");
+
+:root {
+  --brand-ink: #10282a;
+  --brand-sea: #0d5a5e;
+  --brand-sea-light: #2f8f8a;
+  --brand-foam: #7fd1c9;
+  --brand-gold: #ffd23f;
+  --brand-coral: #c23a17;
+  --paper: #f7f6f1;
+  --paper-dark: #e9e6dc;
+  --deep-900: #0b1517;
+  --deep-800: #101e20;
+  --deep-700: #15282a;
+  --deep-600: #1e3638;
+}
+
+.md-header__topic:first-child, .md-nav__title .md-nav__button.md-logo + * { font-family: "Pixelify Sans", var(--md-text-font-family), sans-serif; letter-spacing: .02em; }
+.md-header__topic:first-child { font-weight: 600; font-size: 1.05rem; }
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--paper);
+  --md-primary-fg-color--light: #fbfaf6;
+  --md-primary-fg-color--dark: var(--paper-dark);
+  --md-primary-bg-color: var(--brand-ink);
+  --md-primary-bg-color--light: #10282aa8;
+  --md-accent-fg-color: var(--brand-sea);
+  --md-accent-fg-color--transparent: #0d5a5e1a;
+  --md-accent-bg-color: #ffffff;
+  --md-accent-bg-color--light: #ffffffb3;
+  --md-default-bg-color: #ffffff;
+  --md-default-fg-color: var(--brand-ink);
+  --md-typeset-a-color: #0b6b70;
+  --md-footer-bg-color: var(--brand-ink);
+  --md-footer-bg-color--dark: var(--deep-900);
+  --wiki-chip-on-bg: var(--brand-sea);
+  --wiki-chip-on-fg: #ffffff;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 185;
+  --md-primary-fg-color: var(--deep-800);
+  --md-primary-fg-color--light: var(--deep-700);
+  --md-primary-fg-color--dark: var(--deep-900);
+  --md-primary-bg-color: #eaf4ef;
+  --md-primary-bg-color--light: #eaf4efb3;
+  --md-accent-fg-color: var(--brand-gold);
+  --md-accent-fg-color--transparent: #ffd23f1f;
+  --md-accent-bg-color: var(--deep-900);
+  --md-default-bg-color: var(--deep-700);
+  --md-default-fg-color: #e3efec;
+  --md-code-bg-color: var(--deep-800);
+  --md-typeset-a-color: var(--brand-foam);
+  --md-footer-bg-color: var(--deep-900);
+  --md-footer-bg-color--dark: #070e0f;
+  --wiki-chip-on-bg: var(--brand-gold);
+  --wiki-chip-on-fg: var(--brand-ink);
+}
+
+/* A hairline under the light header, like a printed page. */
+[data-md-color-scheme="default"] .md-header { box-shadow: 0 1px 0 var(--paper-dark); }
+[data-md-color-scheme="default"] .md-header[data-md-state="shadow"], [data-md-color-scheme="default"] .md-header--shadow { box-shadow: 0 1px 0 var(--paper-dark), 0 .2rem .4rem #0000000f; }
+[data-md-color-scheme="default"] .md-search__input { background-color: #10282a0d; }
+[data-md-color-scheme="default"] .md-search__input:hover { background-color: #10282a17; }
+
+.md-typeset h1 { font-weight: 700; color: var(--md-default-fg-color); }
+.md-typeset table:not([class]) th { background: var(--md-code-bg-color); }
+
+/* Home page cards */
+.md-typeset .grid.cards > ul > li { padding: 0; overflow: hidden; }
+.md-typeset .grid.cards > ul > li > p:first-child { margin: 0; }
+.md-typeset .grid.cards img.cover { display: block; width: 100%; aspect-ratio: 7 / 5; object-fit: contain; image-rendering: pixelated; background: linear-gradient(var(--a, #8fc7ea), var(--b, #dcefe0)); }
+.md-typeset .grid.cards > ul > li > :not(:first-child) { margin-left: .8rem; margin-right: .8rem; }
