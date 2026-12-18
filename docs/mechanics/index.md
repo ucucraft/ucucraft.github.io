@@ -68,7 +68,7 @@ The rules and systems of the Sundered Sea, one page each. These pages are placeh
 
 - [Help and tickets](help.md)
 
-    Asking staff for help from inside the game
+    Tickets for bugs, country progression, rules, reports and appeals, in game or in Telegram
 
 </div>
 
