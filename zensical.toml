@@ -13,6 +13,7 @@ extra_javascript = ["javascripts/models.js"]
 
 nav = [
   { "Home" = "index.md" },
+  { "Mechanics" = ["mechanics/index.md", { "The world" = [{ "The Sundered Sea" = "mechanics/sundered-sea.md" }, { "Seasons and weather" = "mechanics/seasons-and-weather.md" }, { "Temperature and clothing" = "mechanics/temperature.md" }, { "World events" = "mechanics/world-events.md" }] }, { "Living off the land" = [{ "Farming" = "mechanics/farming.md" }, { "Natural resources" = "mechanics/natural-resources.md" }, { "Ores and equipment" = "mechanics/ores-and-equipment.md" }, { "Loot chests" = "mechanics/loot-chests.md" }] }, { "People and countries" = [{ "Countries" = "mechanics/countries.md" }, { "Skills and professions" = "mechanics/skills.md" }, { "Combat rules" = "mechanics/combat-rules.md" }, { "Help and tickets" = "mechanics/help.md" }] }, { "Creatures and the sea" = [{ "Mobs and spawning" = "mechanics/mobs.md" }, { "Pirates" = "mechanics/pirates.md" }, { "Ships and sailing" = "mechanics/ships-and-sailing.md" }, { "Mounts and taming" = "mechanics/mounts.md" }] }] },
   # models
   { "About this wiki" = "about.md" },
 ]
@@ -36,11 +37,11 @@ features = [
 ]
 
 [project.theme.font]
-text = "Inter"
+text = "Instrument Sans"
 code = "JetBrains Mono"
 
 [project.theme.icon]
-logo = "lucide/sailboat"
+logo = "lucide/ship-wheel"
 repo = "fontawesome/brands/github"
 
 [[project.theme.palette]]

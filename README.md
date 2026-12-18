@@ -2,7 +2,7 @@
 
 The wiki of the UCUCraft Minecraft server, at **https://ucucraft.github.io**.
 
-For now it holds every custom 3D model on the server, each one turnable and animated in the browser:
+It has placeholder pages for how the server works (**Mechanics**: the world, seasons and weather, farming, countries, skills, ships and more), each a short accurate summary waiting for a full guide. It also holds every custom 3D model on the server, each one turnable and animated in the browser:
 
 - **Creatures**: every mob, animal and mount, with its moves, habitat and abilities.
 - **Ships**: the pirate fleet under sail with crews on deck, and the block builds you get when you capture a ship.

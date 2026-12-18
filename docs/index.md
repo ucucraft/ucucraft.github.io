@@ -4,31 +4,43 @@ hide:
   - toc
 ---
 
-# UCUCraft wiki
+<div class="hero" markdown>
 
-UCUCraft is a Minecraft server set on the **Sundered Sea**: an archipelago of regions, each with its own climate, seasons and weather, monsters and wildlife, and pirates on the water. This wiki is its reference, piece by piece.
+# Every creature, ship and item on the Sundered Sea
 
-For now it covers every custom 3D model on the server. Every creature, ship and item has a page with the model to turn and animate in your browser, and what it does, where to find it and what it is used for.
+The wiki of UCUCraft, a Minecraft server on an archipelago with its own seasons, weather and pirates. Turn each model in your browser, then read where it lives and how the world around it works.
 
-<div class="grid cards" markdown>
+[Browse creatures](creatures/index.md){ .md-button .md-button--primary } [How the server works](mechanics/index.md){ .md-button }
 
--   ![](assets/home/creatures.png){ .cover style="--a:#7db9e8;--b:#dcefe0" }
+</div>
 
-    ### [Creatures](creatures/index.md)
+## Models
 
-    {{creatures}} creatures: regional monsters, animals and mounts, cave dwellers, event mobs and pirates, with every move they make.
+<div class="sections">
+<a href="creatures/"><img src="assets/home/creatures.png" alt=""><strong>Creatures</strong><span class="count">{{creatures}} models</span><span>Regional monsters, animals and mounts, cave dwellers, event mobs and pirate crews, with every move they make</span></a>
+<a href="ships/"><img src="assets/home/ships.png" alt=""><strong>Ships</strong><span class="count">{{ships}} models</span><span>The Black Sails pirate fleet under sail with crews on deck, and the block builds they become once captured</span></a>
+<a href="items/"><img src="assets/home/items.png" alt=""><strong>Items</strong><span class="count">{{items}} models</span><span>Clothing, instruments and finds from the seasons and the weather, and the crops, seeds and dishes of the farms</span></a>
+</div>
 
--   ![](assets/home/ships.png){ .cover style="--a:#7cb0cf;--b:#f0d9a8" }
+## How the server works
 
-    ### [Ships](ships/index.md)
+<div class="mech-list" markdown>
 
-    The {{ships}} ships of the Black Sails pirate fleet, under sail with their crews, and the block builds they become once captured.
+- [The world](mechanics/index.md#the-world)
 
--   ![](assets/home/items.png){ .cover style="--a:#9fc6e4;--b:#f2e9d6" }
+    The Sundered Sea, seasons and weather, temperature and world events
 
-    ### [Items](items/index.md)
+- [Living off the land](mechanics/index.md#living-off-the-land)
 
-    {{items}} items: clothing, instruments and finds from the seasons and the weather, and the crops, seeds, harvests and dishes of the farms.
+    Farming, natural resources, ores and equipment, loot chests
+
+- [People and countries](mechanics/index.md#people-and-countries)
+
+    Countries, skills and professions, combat rules, help
+
+- [Creatures and the sea](mechanics/index.md#creatures-and-the-sea)
+
+    Mobs and spawning, pirates, ships and sailing, mounts
 
 </div>
 
@@ -36,7 +48,7 @@ For now it covers every custom 3D model on the server. Every creature, ship and 
 
 - **Turn** a model by dragging it, or focus it and use the arrow keys. **+** and **−** zoom, **Pause** stops it.
 - **Animation** buttons play a creature's moves: how it appears, walks, attacks and dies, and its special moves.
-- **Colour**, **Stage** and **Gear** buttons switch a creature's colours, a crop's growth stage, or a mount's saddle and chests.
+- **Form**, **Stage** and **Gear** buttons switch a creature's colours, a crop's growth stage, or a mount's saddle and chests.
 - On a ship, **Captured** shows the block build and **Crew on deck** hides or shows the crew.
 - Every page ends with the command that spawns or gives it, for admins testing on a server.
 
