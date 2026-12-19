@@ -31,9 +31,10 @@ The full payment table is in the [progression guide](https://github.com/ucucraft
 - Founding a country and claiming land
 - Ranks, members and shared vaults
 - Diplomacy
-- Eras, paths and what they unlock
+- Eras and what they unlock
 
 ## See also
 
+- [Country paths](paths.md): the five paths, their branches and how the leader picks
 - [Ships and sailing](ships-and-sailing.md)
 - Source: [ucucraft-countries](https://github.com/ucucraft/ucucraft-countries)

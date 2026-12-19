@@ -24,7 +24,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  SOURCES: ucucraft-mobs ucucraft-items ucucraft-weather ucucraft-farming
+  SOURCES: ucucraft-mobs ucucraft-items ucucraft-weather ucucraft-farming ucucraft-countries
 
 jobs:
   check:
@@ -59,6 +59,8 @@ jobs:
         with: {repository: ucucraft/ucucraft-weather, path: repos/ucucraft-weather, sparse-checkout: src/main/resources}
       - uses: actions/checkout@v7
         with: {repository: ucucraft/ucucraft-farming, path: repos/ucucraft-farming, sparse-checkout: src/main/resources}
+      - uses: actions/checkout@v7
+        with: {repository: ucucraft/ucucraft-countries, path: repos/ucucraft-countries, sparse-checkout: src/main/resources}
       - uses: actions/setup-python@v7
         with:
           python-version: '3.14'

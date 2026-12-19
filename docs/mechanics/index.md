@@ -58,6 +58,10 @@ The rules and systems of the Sundered Sea, one page each. These pages are placeh
 
     Claims, diplomacy, shared vaults and eras
 
+- [Country paths](paths.md)
+
+    Five paths, three branches each, and the picks a leader makes at every milestone
+
 - [Skills and professions](skills.md)
 
     Optional professions: smithing, rune carving and trim enchanting
