@@ -1,6 +1,24 @@
-# How the server works
+# Guide
 
-The rules and systems of the Sundered Sea, one page each. These pages are placeholders for now: each says in a few lines what the system does and links to what the wiki already shows.
+How the Sundered Sea works, one page per system. Pages still marked as drafts give the short version and link to what the wiki already shows.
+
+## Getting started
+
+<div class="mech-list" markdown>
+
+- [Logging in](logging-in.md)
+
+    Registering, linking Telegram and the three ways to log in
+
+- [Help and tickets](help.md)
+
+    Tickets for bugs, country progression, rules, reports and appeals, in game or in Telegram
+
+- [Combat rules](combat-rules.md)
+
+    PvP, combat tagging and item limits
+
+</div>
 
 ## The world
 
@@ -16,7 +34,7 @@ The rules and systems of the Sundered Sea, one page each. These pages are placeh
 
 - [Temperature and clothing](temperature.md)
 
-    How warm you feel, and what clothes, food and shelter change
+    How warm you feel, and what clothes, food, shelter and relics change
 
 - [World events](world-events.md)
 
@@ -44,24 +62,6 @@ The rules and systems of the Sundered Sea, one page each. These pages are placeh
 
     Chests around the world that refill on their own timer
 
-</div>
-
-## People and countries
-
-<div class="mech-list" markdown>
-
-- [Logging in](logging-in.md)
-
-    Registering, linking Telegram and the three ways to log in
-
-- [Countries](countries.md)
-
-    Claims, diplomacy, shared vaults and eras
-
-- [Country paths](paths.md)
-
-    Five paths, three branches each, and the picks a leader makes at every milestone
-
 - [Skills and professions](skills.md)
 
     Optional professions: smithing, rune carving and trim enchanting
@@ -70,23 +70,39 @@ The rules and systems of the Sundered Sea, one page each. These pages are placeh
 
     Level caps per enchantment, which template gives what and where scrolls drop
 
-- [Combat rules](combat-rules.md)
+</div>
 
-    PvP, combat tagging and item limits
+## Countries
 
-- [Help and tickets](help.md)
+<div class="mech-list" markdown>
 
-    Tickets for bugs, country progression, rules, reports and appeals, in game or in Telegram
+- [Countries and eras](countries.md)
+
+    Founding, ranks, land, the vault, diplomacy, raids and the twelve eras
+
+- [Country paths](paths.md)
+
+    Five paths, three branches each, and the picks a leader makes at every milestone
+
+- [Relics and the shrine](shrine.md)
+
+    Trophies of the poor lands that give the whole country an effect
 
 </div>
 
 ## Creatures and the sea
 
+These pages sit with the models, under the Creatures and Ships tabs.
+
 <div class="mech-list" markdown>
 
 - [Mobs and spawning](mobs.md)
 
-    Who spawns where, and why they look different in every region
+    Who spawns where, how they fight, difficulty and war bands
+
+- [Drops and artifacts](drops.md)
+
+    What monsters drop, why poor lands pay more, artifacts and relics
 
 - [Pirates](pirates.md)
 

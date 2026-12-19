@@ -1,13 +1,39 @@
-# Countries
+# Countries and eras
 
-Players found countries that claim land, keep shared vaults and deal with each other through diplomacy. A country advances through twelve eras, and each era unlocks crafting of equipment and ships. `/country era` shows your country's progress and what the next era needs.
+Players found countries that claim land, share a vault and deal with each other through alliances and wars. A country climbs twelve eras, and each era unlocks crafting of more equipment and ships. Everything is in one menu: type `/country` (or `/c`).
 
-!!! draft "Placeholder"
-    The full guide is still being written. The summary above is accurate, and the links below lead to what already exists.
+## Founding and joining
+
+- `/country create <name>` founds a country, with you as its leader. A name is 3 to 32 Latin or Ukrainian letters, digits and spaces.
+- `/country invite <player>` invites a player without a country, who has a minute to `/accept <you>`.
+- `/country leave` leaves. A leader can't leave, only `/country disband`.
+- `/country info [name]`, `/country registry` and `/country list` show the countries of the server.
+- The leader sets the country's flag from a banner in the hand (`/country flag`) or designs one in the menu.
+
+## Ranks
+
+From the top: **Leader**, **Noble**, **Citizen** and **Rookie**. New members join as rookies. Nobles may invite, exile, promote, claim land and take from the vault, citizens may invite, and rookies may do none of these. `/country promote` and `/country demote` move a citizen ranked below you one step; `/country kick` exiles one.
+
+## Land
+
+- `/country claim` claims the chunk you stand in, and `/country map` opens the land map, where you can claim and release chunks up to 7 away. New claims must touch the country's land.
+- A country starts with 16 chunks plus 4 per member. Eras, [paths](paths.md) and the Bog Lantern [relic](shrine.md) add more.
+- Claimed land is protected: outsiders can't build, break, open chests or use doors there while it is closed.
+
+## The vault
+
+Each country has a shared vault of three pages (`/country vault` or Treasury in the menu). Anyone in the country can put things in. Taking out is for the leader, nobles and citizens the leader trusts (`/country vault trust <player>`). Each era caps how much copper, iron, gold and diamond the vault may hold.
+
+## Diplomacy and raids
+
+- `/country ally invite <country>` proposes an alliance (the other leader answers with `/country ally accept`), `/country war <country>` declares war and `/country peace <country>` offers peace. The Diplomacy screen in the menu does the same. Wars and alliances are announced to the server.
+- Land is **open** to raiders only while one of its citizens (not away from the keyboard) is on it or within 3 chunks, and for 5 minutes after the last leaves. Then outsiders may break and place blocks and use doors; chests stay locked. Citizens hear when someone intrudes.
+- A new country has 72 hours of grace, a raided country a 2-hour shield, and raid damage is put back 30 minutes after the raid. A crafted breach charge breaks into closed land too, but never chests.
+- Griefing lowers your **social rating**, which comes back with time, defending and peace. It lengthens or shortens grace and shields. `/country raid` shows your land's state and `/country rating` a player's rating.
 
 ## Eras
 
-An era unlocks **crafting**. Gear you loot or take from a fallen enemy works whatever your country's era; only redstone parts also wait for the Age of Mechanisms to be placed or used.
+An era unlocks **crafting**. Gear you loot or take from a fallen enemy works whatever your country's era; only redstone parts also wait for the Age of Mechanisms to be placed or used. `/country era` shows your country's progress and what the next era needs.
 
 | Era | Unlocks crafting of |
 |---|---|
@@ -24,17 +50,15 @@ An era unlocks **crafting**. Gear you loot or take from a fallen enemy works wha
 | Age of Relics | Maces, wind charges, tridents, conduits, totems, enchanted golden apples |
 | Netherite Age | Netherite gear, beacons, elytra, end crystals, shulker boxes |
 
-The full payment table is in the [progression guide](https://github.com/ucucraft/ucucraft-map/blob/main/PROGRESSION.md).
+The era also sets what [artifacts](drops.md#artifacts) your citizens find (stone, copper, iron or diamond) and how many shrine slots the country has. The full payment table is in the [progression guide](https://github.com/ucucraft/ucucraft-map/blob/main/PROGRESSION.md).
 
-## What this page will cover
+## Paths and relics
 
-- Founding a country and claiming land
-- Ranks, members and shared vaults
-- Diplomacy
-- Eras and what they unlock
+At the Copper, Iron, Golden, Diamond and Netherite Ages the leader picks a node on the country's [path](paths.md). Relics that mobs drop in poor lands go into the country's [shrine](shrine.md) for effects of the same kind.
 
 ## See also
 
 - [Country paths](paths.md): the five paths, their branches and how the leader picks
+- [Relics and the shrine](shrine.md)
 - [Ships and sailing](ships-and-sailing.md)
-- Source: [ucucraft-countries](https://github.com/ucucraft/ucucraft-countries)
+- Source: [ucucraft-countries](https://github.com/ucucraft/ucucraft-countries) ([commands](https://github.com/ucucraft/ucucraft-countries/blob/main/docs/README.md))

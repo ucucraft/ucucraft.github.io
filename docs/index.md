@@ -10,7 +10,7 @@ hide:
 
 The wiki of UCUCraft, a Minecraft server on an archipelago with its own seasons, weather and pirates. Turn each model in your browser, then read where it lives and how the world around it works.
 
-[Browse creatures](creatures/index.md){ .md-button .md-button--primary } [How the server works](mechanics/index.md){ .md-button }
+[Browse creatures](creatures/index.md){ .md-button .md-button--primary } [Read the guide](mechanics/index.md){ .md-button }
 
 </div>
 
@@ -19,12 +19,16 @@ The wiki of UCUCraft, a Minecraft server on an archipelago with its own seasons,
 <div class="sections">
 <a href="creatures/"><img src="assets/home/creatures.png" alt=""><strong>Creatures</strong><span class="count">{{creatures}} models</span><span>Regional monsters, animals and mounts, cave dwellers, event mobs and pirate crews, with every move they make</span></a>
 <a href="ships/"><img src="assets/home/ships.png" alt=""><strong>Ships</strong><span class="count">{{ships}} models</span><span>The Black Sails pirate fleet under sail with crews on deck, and the block builds they become once captured</span></a>
-<a href="items/"><img src="assets/home/items.png" alt=""><strong>Items</strong><span class="count">{{items}} models</span><span>Clothing, instruments and finds from the seasons and the weather, and the crops, seeds and dishes of the farms</span></a>
+<a href="items/"><img src="assets/home/items.png" alt=""><strong>Items</strong><span class="count">{{items}} models</span><span>Clothing, instruments and finds from the seasons and the weather, the crops, seeds and dishes of the farms, and the relics of the poor lands</span></a>
 </div>
 
 ## How the server works
 
 <div class="mech-list" markdown>
+
+- [Getting started](mechanics/index.md#getting-started)
+
+    Logging in, help and tickets, combat rules
 
 - [The world](mechanics/index.md#the-world)
 
@@ -32,15 +36,19 @@ The wiki of UCUCraft, a Minecraft server on an archipelago with its own seasons,
 
 - [Living off the land](mechanics/index.md#living-off-the-land)
 
-    Farming, natural resources, ores and equipment, loot chests
+    Farming, natural resources, ores and equipment, loot chests, skills, enchanting
 
-- [People and countries](mechanics/index.md#people-and-countries)
+- [Countries](mechanics/index.md#countries)
 
-    Logging in, countries, skills and professions, combat rules, help
+    Land, the vault, diplomacy and raids, the twelve eras, paths and the relic shrine
 
-- [Creatures and the sea](mechanics/index.md#creatures-and-the-sea)
+- [Creatures and their drops](mechanics/mobs.md)
 
-    Mobs and spawning, pirates, ships and sailing, mounts
+    Who spawns where, war bands, and what monsters drop: artifacts of your era and relics from the poor lands
+
+- [Ships and sailing](mechanics/ships-and-sailing.md)
+
+    Building, sailing and piloting your own ships, and the Black Sails pirates
 
 </div>
 

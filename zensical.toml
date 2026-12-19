@@ -13,9 +13,24 @@ extra_javascript = ["javascripts/models.js"]
 
 nav = [
   { "Home" = "index.md" },
-  { "Mechanics" = ["mechanics/index.md", { "The world" = [{ "The Sundered Sea" = "mechanics/sundered-sea.md" }, { "Seasons and weather" = "mechanics/seasons-and-weather.md" }, { "Temperature and clothing" = "mechanics/temperature.md" }, { "World events" = "mechanics/world-events.md" }] }, { "Living off the land" = [{ "Farming" = "mechanics/farming.md" }, { "Natural resources" = "mechanics/natural-resources.md" }, { "Ores and equipment" = "mechanics/ores-and-equipment.md" }, { "Loot chests" = "mechanics/loot-chests.md" }] }, { "People and countries" = [{ "Logging in" = "mechanics/logging-in.md" }, { "Countries" = "mechanics/countries.md" }, { "Country paths" = "mechanics/paths.md" }, { "Skills and professions" = "mechanics/skills.md" }, { "Enchanting and class scrolls" = "mechanics/enchanting.md" }, { "Combat rules" = "mechanics/combat-rules.md" }, { "Help and tickets" = "mechanics/help.md" }] }, { "Creatures and the sea" = [{ "Mobs and spawning" = "mechanics/mobs.md" }, { "Pirates" = "mechanics/pirates.md" }, { "Ships and sailing" = "mechanics/ships-and-sailing.md" }, { "Mounts and taming" = "mechanics/mounts.md" }] }] },
-  # models
-  { "About this wiki" = "about.md" },
+  { "Guide" = [
+    "mechanics/index.md",
+    { "Getting started" = [{ "Logging in" = "mechanics/logging-in.md" }, { "Help and tickets" = "mechanics/help.md" }, { "Combat rules" = "mechanics/combat-rules.md" }] },
+    { "The world" = [{ "The Sundered Sea" = "mechanics/sundered-sea.md" }, { "Seasons and weather" = "mechanics/seasons-and-weather.md" }, { "Temperature and clothing" = "mechanics/temperature.md" }, { "World events" = "mechanics/world-events.md" }] },
+    { "Living off the land" = [{ "Farming" = "mechanics/farming.md" }, { "Natural resources" = "mechanics/natural-resources.md" }, { "Ores and equipment" = "mechanics/ores-and-equipment.md" }, { "Loot chests" = "mechanics/loot-chests.md" }, { "Skills and professions" = "mechanics/skills.md" }, { "Enchanting and class scrolls" = "mechanics/enchanting.md" }] },
+    { "Countries" = [{ "Countries and eras" = "mechanics/countries.md" }, { "Country paths" = "mechanics/paths.md" }, { "Relics and the shrine" = "mechanics/shrine.md" }] },
+  ] },
+  { "Creatures" = [
+    "creatures/index.md",
+    { "Mobs and spawning" = "mechanics/mobs.md" },
+    { "Drops and artifacts" = "mechanics/drops.md" },
+    { "Pirates" = "mechanics/pirates.md" },
+    { "Mounts and taming" = "mechanics/mounts.md" },
+    "@creatures",
+  ] },
+  { "Ships" = ["ships/index.md", { "Ships and sailing" = "mechanics/ships-and-sailing.md" }, "@ships"] },
+  { "Items" = ["items/index.md", "@items"] },
+  { "About" = "about.md" },
 ]
 
 [project.theme]
@@ -28,6 +43,8 @@ features = [
   "navigation.indexes",
   "navigation.instant",
   "navigation.instant.progress",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
   "navigation.path",
   "navigation.prune",
   "navigation.top",

@@ -5,6 +5,10 @@ Ordinary plants follow the land too. A plant grows at normal speed in its home r
 !!! draft "Placeholder"
     The full guide is still being written. The summary above is accurate, and the links below lead to what already exists.
 
+## The Seed Reliquary
+
+A **Seed Reliquary** in a country's [shrine](shrine.md) lets plants from a kindred climate grow at 50% of the usual rate in that country's claims instead of a quarter (37.5% at half strength). Plants from a foreign climate still don't grow.
+
 ## What this page will cover
 
 - Which plants are at home where
@@ -15,4 +19,5 @@ Ordinary plants follow the land too. A plant grows at normal speed in its home r
 
 - [The Sundered Sea](sundered-sea.md)
 - [Farming](farming.md)
+- [Relics and the shrine](shrine.md)
 - Source: [ucucraft-natural-resources](https://github.com/ucucraft/ucucraft-natural-resources)

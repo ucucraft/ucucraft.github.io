@@ -5,6 +5,10 @@ Every spot has a temperature: the climate belt and region, the season and the ti
 !!! draft "Placeholder"
     The full guide is still being written. The summary above is accurate, and the links below lead to what already exists.
 
+## Country relics
+
+A **Hearth Ember** or **Sun Urn** in your country's [shrine](shrine.md) makes the weather feel up to 6 °C milder in your country's claims (3 °C at half strength): warmer in the cold, cooler in the heat, never past the comfortable range.
+
 ## What this page will cover
 
 - How the temperature at a spot is worked out
@@ -17,4 +21,5 @@ Every spot has a temperature: the climate belt and region, the season and the ti
 - [Hats](../items/hats/index.md)
 - [Clothing](../items/clothing/index.md)
 - [Kitchen](../items/kitchen/index.md)
+- [Relics and the shrine](shrine.md)
 - Source: [ucucraft-weather](https://github.com/ucucraft/ucucraft-weather)
