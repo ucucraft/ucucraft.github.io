@@ -15,4 +15,5 @@ Every monster wears a full animated body of its own over the vanilla mob. Which 
 ## See also
 
 - [All creatures](../creatures/index.md)
+- [War bands](../creatures/encounters/index.md): roles, plans and each land's band
 - Source: [ucucraft-mobs](https://github.com/ucucraft/ucucraft-mobs)
