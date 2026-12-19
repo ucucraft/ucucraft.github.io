@@ -53,9 +53,6 @@ Throwing enchanted gear into shimmer takes it apart and gives back some of its t
 
 **Ordinary** is the cap for everyone. **Trim table** and **Carving** need a Runesmith. Carving is listed as tiers 1–2 / 3–4 / 5. "—" means that way can't give the enchantment. Template names in capitals are vanilla trim templates, which work at both the trim table and for carving. Lower-case names are paper patterns, for the trim table only.
 
-!!! warning "Server-wide caps"
-    For now the server also cuts **Protection to III** and **Sharpness to IV** on every item, including carved ones, whenever the item is picked up or clicked.
-
 ### Armor
 
 | Enchantment | Vanilla max | Ordinary | Trim table | Carving | Template | Where the template drops |
