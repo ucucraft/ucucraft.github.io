@@ -14,5 +14,6 @@ Professions are optional. A class scroll makes you a specialist, with smithing, 
 
 ## See also
 
+- [Enchanting and class scrolls](enchanting.md): caps, templates, carving and where scrolls drop
 - [Ores and equipment](ores-and-equipment.md)
 - Source: [ucucraft-skills](https://github.com/ucucraft/ucucraft-skills)

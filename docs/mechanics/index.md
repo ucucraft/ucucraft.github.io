@@ -62,6 +62,10 @@ The rules and systems of the Sundered Sea, one page each. These pages are placeh
 
     Optional professions: smithing, rune carving and trim enchanting
 
+- [Enchanting and class scrolls](enchanting.md)
+
+    Level caps per enchantment, which template gives what and where scrolls drop
+
 - [Combat rules](combat-rules.md)
 
     PvP, combat tagging and item limits
