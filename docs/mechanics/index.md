@@ -82,7 +82,7 @@ How the Sundered Sea works, one page per system. Pages still marked as drafts gi
 
 - [Country paths](paths.md)
 
-    Five paths, three branches each, and the picks a leader makes at every milestone
+    Five paths, each with three branch trees a country climbs with a point per era
 
 - [Relics and the shrine](shrine.md)
 
