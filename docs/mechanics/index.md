@@ -92,7 +92,7 @@ How the Sundered Sea works, one page per system. Pages still marked as drafts gi
 
 ## Creatures and the sea
 
-These pages sit with the models, under the Creatures and Ships tabs.
+These pages sit with the models, under the Creatures, Ships and Items tabs.
 
 <div class="mech-list" markdown>
 
@@ -103,6 +103,10 @@ These pages sit with the models, under the Creatures and Ships tabs.
 - [Drops and artifacts](drops.md)
 
     What monsters drop, why poor lands pay more, artifacts and relics
+
+- [Wardrobe and cosmetics](wardrobe.md)
+
+    The hats and coats mobs drop, and how to wear them over your armour
 
 - [Pirates](pirates.md)
 

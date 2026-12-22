@@ -22,6 +22,7 @@ A mob's harder difficulty (from your gear and your country's era) raises every c
 - **Its own drop and trophy.** Each species has one, such as a Floe Admiral's prismarine shards and herald sigil, or a Pine Marauder's pine pitch.
 - **Something from its land.** One roll (two for Champions, three for Elites) on the table of the place it lived: a material of that region, a cave biome or the event that brought it. Many of these are the [mob drop materials](../items/index.md) the eras and crafts ask for. Deep caves pay more, ×1.25 below sea level and ×1.5 below Y −32.
 - **Salvaged armour.** Now and then a worn armour piece (15–45% durability left) of what your country can craft.
+- **The hat or coat it wears,** for your [wardrobe](wardrobe.md). Everyday mobs drop theirs too.
 - **An artifact,** if the mob carried a weapon. See below.
 - **Relics,** in poor lands only. See below.
 

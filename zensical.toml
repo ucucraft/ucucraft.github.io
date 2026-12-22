@@ -29,7 +29,7 @@ nav = [
     "@creatures",
   ] },
   { "Ships" = ["ships/index.md", { "Ships and sailing" = "mechanics/ships-and-sailing.md" }, "@ships"] },
-  { "Items" = ["items/index.md", "@items"] },
+  { "Items" = ["items/index.md", { "Wardrobe and cosmetics" = "mechanics/wardrobe.md" }, "@items"] },
   { "About" = "about.md" },
 ]
 
