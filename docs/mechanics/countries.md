@@ -20,6 +20,20 @@ From the top: **Leader**, **Noble**, **Citizen** and **Rookie**. New members joi
 - A country starts with 16 chunks plus 4 per member. Eras, [paths](paths.md) and the Bog Lantern [relic](shrine.md) add more.
 - Claimed land is protected: outsiders can't build, break, open chests or use doors there while it is closed.
 
+### Outposts
+
+From the Iron Age a country can hold land away from home, such as a fort on another island. A claim that touches neither your homeland nor an outpost founds a new **outpost**, at least 6 chunks from the homeland; claims next to an outpost grow it. Outposts have their own allowance, separate from the homeland's, and it grows with the eras:
+
+| From | Outposts | Chunks between them |
+|---|---|---|
+| Iron Age | 1 | 9 |
+| Golden Age | 2 | 20 |
+| Age of Gunpowder | 3 | 32 |
+| Diamond Age | 3 | 45 |
+| Netherite Age | 4 | 64 |
+
+An outpost is your country's land in every other way: protected, and open to raiders under the same rules. `/country info` shows how many outposts and outpost chunks you have.
+
 ## The vault
 
 Each country has a shared vault of three pages (`/country vault` or Treasury in the menu). Anyone in the country can put things in. Taking out is for the leader, nobles and citizens the leader trusts (`/country vault trust <player>`). Each era caps how much copper, iron, gold and diamond the vault may hold.
@@ -27,9 +41,20 @@ Each country has a shared vault of three pages (`/country vault` or Treasury in 
 ## Diplomacy and raids
 
 - `/country ally invite <country>` proposes an alliance (the other leader answers with `/country ally accept`), `/country war <country>` declares war and `/country peace <country>` offers peace. The Diplomacy screen in the menu does the same. Wars and alliances are announced to the server.
+- Allies may build and use doors on each other's land, but not open chests. A leader changes that per ally with `/country ally access <country> <none|doors|build|containers>`. Allies never count as raiders.
 - Land is **open** to raiders only while one of its citizens (not away from the keyboard) is on it or within 3 chunks, and for 5 minutes after the last leaves. Then outsiders may break and place blocks and use doors; chests stay locked. Citizens hear when someone intrudes.
 - A new country has 72 hours of grace, a raided country a 2-hour shield, and raid damage is put back 30 minutes after the raid. A crafted breach charge breaks into closed land too, but never chests.
 - Griefing lowers your **social rating**, which comes back with time, defending and peace. It lengthens or shortens grace and shields. `/country raid` shows your land's state and `/country rating` a player's rating.
+
+## Alliances
+
+Several countries can join one named **alliance**:
+
+- A leader founds one with `/country alliance create <name>` and invites countries with `/country alliance invite <country>`; their leader answers with `/country alliance accept`. Joining makes the country an ally of every member.
+- With two or more members the alliance can claim **common land**: `/country alliance claim` in the chunk you stand on, 6 chunks for each member country. The first chunk can go anywhere; later ones must touch the alliance's land or a member's land.
+- Citizens of every member country may build and open chests on common land, and no one else may. It is never raided, and explosions, fire and breach charges leave it alone.
+- Members can't end their alliance with each other or declare war on each other while both are in it. `/country alliance leave` leaves, and the founding country may `kick` a member or `disband`. An alliance left with one member dissolves and its land goes back to the wild.
+- `/country alliance info` shows the members and land, and `/country alliance list` every alliance.
 
 ## Eras
 
