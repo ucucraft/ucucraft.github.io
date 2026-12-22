@@ -8,7 +8,7 @@ Every monster on the Sundered Sea wears a full animated body of its own over the
 - **Caves.** Under the surface, in cave biomes or in the dark more than eight blocks down, three spawns in ten become cave dwellers. Dripstone, lush, ice and sulfur caves each add kinds of their own, and the worst of them live below Y 0 and in the deep dark. The geode mobs of the Geodehaven regions follow you underground.
 - **Events.** During a blood moon, an eclipse, a sandstorm, an eruption and the other [world events](world-events.md), most spawns come from the event's own monsters. Sandstorms also send patrols of husks and skeletons out of the dust.
 - **Seasons.** Each season has five kinds of its own, such as the Blossom Gardener in spring and the Snowman Shambler in winter. Summer kinds stay where it is warm and winter kinds where it is cold.
-- **The open sea.** Sailors meet sea creatures around their ship, from dolphins and turtles to sharks and the Tidecoil Serpent, and the Black Sails [pirates](pirates.md) hunt ships.
+- **The open sea.** Sailors meet sea creatures around their ship, from whales and turtles to sharks and the Tidecoil Serpent. Some threats attack only the ship, some only people and some both. Each has its own trick: the Keelclaw Crab holds your keel, the Reef Siren sings you off the deck (sneak to resist) and the Abyssal Kraken slams its arms down. Watch for the wind-up and turn away. Sea creatures can batter a hull but never sink it. The Black Sails [pirates](pirates.md) hunt ships too.
 - **Everyday outfits.** An ordinary zombie, skeleton or creeper often wears clothes of its own. Only the look changes.
 
 Monsters dress for the season too: pumpkin heads in autumn and, now and then, Christmas hats in winter.
