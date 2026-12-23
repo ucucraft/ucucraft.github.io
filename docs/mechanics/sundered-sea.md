@@ -5,6 +5,10 @@ UCUCraft is played on the Sundered Sea, a hand-authored archipelago. Each island
 !!! draft "Placeholder"
     The full guide is still being written. The summary above is accurate, and the links below lead to what already exists.
 
+## Roads
+
+Roads are faster than open ground. On a dirt path or a paved road (any bricks, tiles, polished stone, cobblestone or smooth stone, with their slabs and stairs) you walk 12% faster, and whatever you ride, from horses and camels to pigs and striders, runs 35% faster. Gravel, packed mud and wooden planks, slabs and stairs count as rough road and give half as much. The push stays through a jump and ends when you step off.
+
 ## What this page will cover
 
 - The regions and how to recognise them
