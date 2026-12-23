@@ -6,7 +6,7 @@ Anyone can enchant, but only to level I. Going higher takes a **Runesmith**, a p
 
 | Way | Who | How high | How |
 |---|---|---|---|
-| Ordinary enchanting | everyone | **I** | The lapis enchanting table, villagers, loot, fishing and mob drops all stop at level I. You can still get several compatible enchantments on one item. |
+| Ordinary enchanting | everyone | **I** | The lapis enchanting table, loot, fishing and mob drops all stop at level I. You can still get several compatible enchantments on one item. |
 | Trim table | Runesmith, any level | **III**, or the vanilla maximum if that is lower | Sneak and right-click an enchanting table with an empty hand. Pick the gear, then a template. Each template adds **one level** and costs **2 XP levels** per level of the result. |
 | Carving | Runesmith | Up to the **vanilla maximum**, by material | Template, trim material and gear at a smithing table (shift-click the result), or sneak-right-click for weapons and tools. A memory minigame decides the result. Only the 18 vanilla trim templates can be carved. |
 
