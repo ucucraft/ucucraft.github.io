@@ -131,7 +131,9 @@ The curses have no template.
 
 ## Class scrolls
 
-A class scroll is glinting paper that teaches one profession. Right-click it to learn the class; the scroll is used up. You can have one class at a time. A different scroll switches you to its class at level 1, and `/skills class remove` forgets your class. `/skills class` shows your class, level and XP.
+A class scroll is a glinting scroll that teaches one profession. Right-click it to learn the class; the scroll is used up. You can have one class at a time. A different scroll switches you to its class at level 1, and `/skills class remove` forgets your class. `/skills class` opens the class menu: your class, level, XP and Warrior stance, and a page for each class with what it learns at each level and where its scrolls come from. You can forget your class there too.
+
+Each class has its own scroll: parchment on two wooden rods, sealed in the class's colour (red Warrior, green Hunter, purple Thief, orange Blacksmith, blue Runesmith).
 
 | Class | What it does |
 |---|---|
