@@ -6,7 +6,7 @@ Players found countries that claim land, share a vault and deal with each other 
 
 - `/country create <name>` founds a country, with you as its leader. A name is 3 to 32 Latin or Ukrainian letters, digits and spaces.
 - `/country invite <player>` invites a player without a country, who has a minute to `/accept <you>`.
-- `/country leave` leaves. A leader can't leave, only `/country disband`.
+- `/country leave` leaves. A leader can't leave: first hand the country to another citizen with `/country transfer <player>` (or **Make leader** on their page in the menu), or `/country disband` it. After a handover you are a Noble, and only the new leader can hand it back. If a leader has gone for good, ask an admin in a [ticket](help.md).
 - `/country info [name]`, `/country registry` and `/country list` show the countries of the server.
 - The leader sets the country's flag from a banner in the hand (`/country flag`) or designs one in the menu.
 
