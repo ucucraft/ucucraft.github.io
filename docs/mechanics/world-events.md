@@ -12,18 +12,54 @@ You cannot open the Nether yourself. An obsidian frame will not light, and porta
 - **Left behind.** Whoever is still in the Nether when the rift closes dies, and everything they carry stays there. If you log out in the Nether, you die the next time you log in while no rift is open. A respawn anchor in the Nether only works while a rift is open; otherwise you respawn at the world spawn.
 - **Restarts.** If the server restarts while a rift is open, everyone in the Nether is brought back to the overworld end first.
 
-!!! draft "Placeholder"
-    The full guide is still being written. The summary above is accurate, and the links below lead to what already exists.
+## Sky events
 
-## What this page will cover
+These take over the whole sky and roll once a day or night.
 
-- Every event, when it happens and how to survive it
-- Event creatures
-- Event finds
-- Scheduled events and notices
+| Event | When | What happens |
+|---|---|---|
+| **Solar eclipse** | At sunrise, about 1 day in 20 | A square moon slides over the sun. For two and a half minutes of totality it's as dark as night: monsters spawn, the undead stop burning, extra buffed mobs come for players near the surface (drowned at sea) and beds don't work |
+| **Blood moon** | A whole night, on about a third of full moons | The moon and sky turn red. Night spawns are buffed, extra monsters arrive around players and nobody can sleep |
+| **Aurora** | Most nights, in the polar, subarctic and boreal belts | Green and violet curtains in the northern sky; snow and rain pause under them. Outdoors, an aurora shard may drift down to you |
+
+## Regional events
+
+These strike one place at a time. Chat announces them, and `/climate` shows what's near you.
+
+| Event | Where | What happens and how to survive |
+|---|---|---|
+| **Volcanic eruption** | At a volcano | Tremors warn you, then a lava and smoke column, ash fog and heat. Lava rises and spills down the slopes in streams and burns harder than normal lava. Magma bombs blast craters. Keep off the slopes |
+| **Tsunami** | Low coasts, when someone is near sea level | The water draws back first: that's your warning. Then a wall of water rushes inland, sweeps up players, mobs and boats and floods low ground. Get to high ground |
+| **Earthquake** | Anywhere on land | A three-second warning, then a main shock and aftershocks. Grounded players take up to 4 damage; crouch to cut damage and knockback by 60% |
+| **Tornado** | Out of a strong storm over land in temperate to subtropical belts, mostly spring and summer | A dark funnel you can hear 160 blocks off. Within 16 blocks it pulls in exposed players, mobs, items and boats and throws them. Sneak to cut the pull, or get under a roof. It tears up plants and snow, but never inside a country's claims |
+| **Sandstorm** | Desert regions | Thick sand fog, strong wind and slowness. Some bring their own music |
+| **Heat wave / cold snap** | One climate belt, 900 blocks across | The temperature swings hard. You get a notice walking in and out |
+| **Meteor shower** | At night | Glowing meteors streak down and crater the ground with a meteorite of real rock. Protected land is left alone |
+
+## Event finds
+
+Some things only come from events:
+
+| Find | Where |
+|---|---|
+| Meteoric Iron | Meteors that land (35%) |
+| Pumice, Obsidian Glass | Lava bombs from an eruption, clear of the lava |
+| Fulgurite | Lightning striking sand or gravel |
+| Aurora Shard | Outdoors under an aurora at night |
+
+See [Weather finds](../items/finds/index.md). Some fish bite only during events, such as the blood piranha and the eclipse eel; see [Fishing](fishing.md).
+
+## Enderstone Blight
+
+Staff can start an **Enderstone Blight**: for 15 minutes, a patch of wilderness far from any claims turns to end stone, threaded with five Enderstone ores. Mine fast, because when it ends the land is put back as it was. Chat announces it, it shows on your season line when you're close, and the web map marks it as a pulsing rectangle.
+
+## Event creatures
+
+Eclipses, blood moons and other events bring their own monsters; see [Season and event creatures](../creatures/events/index.md) and [Mobs](mobs.md).
 
 ## See also
 
+- [Seasons and weather](seasons-and-weather.md)
 - [Weather finds](../items/finds/index.md)
 - [Event creatures](../creatures/events/index.md)
 - Source: [ucucraft-weather](https://github.com/ucucraft/ucucraft-weather)

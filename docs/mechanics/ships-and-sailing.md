@@ -1,19 +1,61 @@
 # Ships and sailing
 
-Players build ships from blocks or deploy ready-made ones, then sail them. A country's era decides which ships its members may deploy, assemble and pilot. Passenger seats are open to everyone, so anyone can ride along as a ferry passenger.
+Ships are real block structures that float, sail and take damage. Deploy a ready-made ship from a kit, or build your own hull and give it a ship's wheel. Your country's era decides which ships you can deploy, assemble and steer, but anyone can ride as a passenger.
 
-!!! draft "Placeholder"
-    The full guide is still being written. The summary above is accurate, and the links below lead to what already exists.
+## Ready-made ships
 
-## What this page will cover
+Craft a kit and use it on the water to deploy the ship. Each has seats, storage and its own speed and health. Banners and wood types can be changed in the recipe.
 
-- Ready-made ships and custom hulls
-- Steering and sailing
-- Which era unlocks what
-- Ferries
+| Ship | Era needed |
+|---|---|
+| Small Ship: fast and light, two seats and a double chest | Iron Age |
+| Mirewood Punt, Fjord Longship, Dune Felucca | Iron Age |
+| Verdigris Coaster | Age of Mechanisms |
+| Large Ship: more health, two double chests, many seats | Golden Age |
+| Lanternport Cog, Verdhollow Junk | Golden Age |
+| Marblehold Barge | Diamond Age |
+
+The regional kits are built in the style of the land they come from. See every ship in 3D under [Ships](../ships/index.md).
+
+## Custom ships
+
+From the **Diamond Age** you can build your own:
+
+1. Build a hull from allowed blocks: wood, metal and functional blocks. Stone, dirt and other natural blocks aren't allowed.
+2. Craft a **Ship's Wheel** and place it on the hull.
+3. Right-click the wheel and press **Assemble**. The blocks become a moving ship.
+4. To stop for good, right-click where the wheel is and **Disassemble**; the blocks go back into the world.
+
+How big a custom ship can be depends on your era: 200 blocks in the Diamond Age, 500 in the Age of Relics and 1000 in the Netherite Age. Heavy hulls sit lower in the water. Glowstone, end rods and other light-giving blocks act as floats, and enough of them make an airship; propellers and thrusters can lift a hull too.
+
+## Sailing
+
+Right-click the ship or a seat to board. The seat behind the wheel steers.
+
+| Key | Action |
+|---|---|
+| W / S | Forward / back and brake |
+| A / D | Turn left / right |
+| Space / Sprint | Climb / descend (airships) |
+
+- **Seats**: bottom-half stairs and carpets are seats. Anyone can sit, whatever their era, so a ship works as a ferry.
+- **Storage**: chests, barrels and other containers on board stay usable at sea, and crafting tables, anvils and enchanting tables work.
+- **Leads**: an animal leashed to a fence on deck stays tied while you sail.
+- **Cannons**: a dispenser with obsidian behind it fires its contents. Fire them all from the ship menu, or right-click one obsidian block to fire that cannon.
+- **Damage**: ships lose health from collisions and attacks and regenerate over time. A ship at zero health tries to put itself back into the world as blocks.
+- **Land vehicles**: hang wheels on both sides of a hull and the same ship's wheel drives it on land.
+
+## Dangers at sea
+
+Sea creatures swarm around ships, from sharks and sirens to the Abyssal Kraken that drags sailors under; see [Mobs](mobs.md). They can batter a hull but never sink it. The Black Sails [pirates](pirates.md) hunt ships, board them, and can be beaten for their loot or their whole ship.
+
+## Getting around on land
+
+Roads are faster than open ground: walking on a road is 12% faster, and anything you ride runs 35% faster. See [Roads](sundered-sea.md#roads).
 
 ## See also
 
-- [Countries](countries.md)
-- [Pirates](pirates.md)
+- [Countries and eras](countries.md)
+- [Pirates](pirates.md): capturing a ship
+- [Fishing](fishing.md)
 - Source: [BlockShips](https://github.com/ucucraft/BlockShips)

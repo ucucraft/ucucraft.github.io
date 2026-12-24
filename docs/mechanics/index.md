@@ -1,6 +1,6 @@
 # Guide
 
-How the Sundered Sea works, one page per system. Pages still marked as drafts give the short version and link to what the wiki already shows.
+How the Sundered Sea works, one page per system. Every player command is listed on one page in [Commands](commands.md).
 
 ## Getting started
 
@@ -16,7 +16,11 @@ How the Sundered Sea works, one page per system. Pages still marked as drafts gi
 
 - [Combat rules](combat-rules.md)
 
-    PvP, combat tagging and item limits
+    Where PvP is on, combat tagging, respawn protection, item limits and voice chat
+
+- [Commands](commands.md)
+
+    Every player command in one place
 
 </div>
 
@@ -56,7 +60,7 @@ How the Sundered Sea works, one page per system. Pages still marked as drafts gi
 
 - [Ores and equipment](ores-and-equipment.md)
 
-    Custom ores, rose-gold gear and profession tools
+    Ore provinces, the armour ladder, rose gold, wings, shimmer and tools
 
 - [Loot chests](loot-chests.md)
 
@@ -64,7 +68,11 @@ How the Sundered Sea works, one page per system. Pages still marked as drafts gi
 
 - [Skills and professions](skills.md)
 
-    Optional professions: smithing, rune carving and trim enchanting
+    Five classes, levels capped by your era, and skill trees
+
+- [Fishing](fishing.md)
+
+    36 kinds of fish, rods by era, the tension bar, stocks and sea charts
 
 - [Enchanting and class scrolls](enchanting.md)
 
@@ -114,7 +122,7 @@ These pages sit with the models, under the Creatures, Ships and Items tabs.
 
 - [Ships and sailing](ships-and-sailing.md)
 
-    Building, sailing and piloting your own ships
+    Ship kits by era, custom hulls, cannons and ferries
 
 - [Mounts and taming](mounts.md)
 

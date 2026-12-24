@@ -1,18 +1,78 @@
 # Ores and equipment
 
-The server adds its own ores, rose-gold equipment and profession tools, including the blacksmith hammer used for smithing. Enderstone ore appears in Enderstone Blight deposits during world events.
+The server rebalances armour into a clear ladder, adds rose gold between iron and diamond, and brings its own tools: wings, lockpicks, the blacksmith hammer and shimmer. Ores differ from island to island, and Enderstone ores appear only during the Enderstone Blight.
 
-!!! draft "Placeholder"
-    The full guide is still being written. The summary above is accurate, and the links below lead to what already exists.
+## Where ores are
 
-## What this page will cover
+The Sundered Sea has no ordinary ore spread. Each island sits in an **ore province** that decides what lies underground, so one island is rich in copper and another in iron. That's why countries trade, and why the [era payments](countries.md#eras) let an ore-rich country pay in its own metal.
 
-- Custom ores and where they form
-- Rose-gold equipment
-- Profession tools
+**Enderstone ores** (diamond, gold, iron, redstone and coal set in end stone) appear only during an [Enderstone Blight](world-events.md#enderstone-blight). Fortune works as on normal ores, and Silk Touch gives a placeable sample.
+
+## Armour
+
+Armour values follow one ladder. Vanilla pieces are updated the moment you wear them.
+
+| Tier | Helmet | Chest | Legs | Boots | Total | Full-set bonus |
+|---|:--:|:--:|:--:|:--:|:--:|---|
+| Leather | 1 | 2 | 1 | 1 | **5** | Speed |
+| Copper | 2 | 3 | 2 | 1 | **8** | |
+| Chainmail | 2 | 4 | 3 | 2 | **11** | |
+| Iron | 2 | 6 | 5 | 2 | **15** | |
+| Rose Gold | 3 | 6 | 5 | 3 | **17**, with toughness | |
+| Gold | vanilla | | | | | Haste and Speed |
+| Diamond, Netherite | vanilla | | | | | |
+
+Chainmail can be crafted from iron ingots and nuggets.
+
+## Rose gold
+
+Craft a **Raw Rose Gold Alloy** from raw iron, raw gold and raw copper (shapeless), then smelt it into a **Rose Gold Ingot**. Ingots make a full armour set between iron and diamond. Your country's era decides what you can craft; see [Countries and eras](countries.md#eras).
+
+## Tools
+
+- **Blacksmith hammer**: five iron ingots and two sticks. Only a Blacksmith can craft it; it forges modifiers onto gear at an anvil. See [Skills](skills.md#blacksmith).
+- **Lockpick**: a Thief's tool for picking locked containers. Brass fittings from mobs make it cheaper.
+- **Shimmer Bucket**: pours a still, glowing pool that doesn't spread. Anyone who falls in is lifted out by Levitation. Items thrown in **come apart into their ingredients**, scaled by durability (one iron ingot gives nine nuggets). Items without a recipe come back washed of their enchantments and trims. Curses stay. A bucket scoops the pool back up.
+
+## Wings
+
+Six pairs of wings are worn in the chest slot like an elytra, but nothing pushes them: rockets do nothing and riptide won't launch you. They glide down from wherever you jump. Each is crafted from one mob family's drops, some fold in the wrong weather, and all repair with phantom membrane.
+
+| Wings | Recipe | Folds in | Durability |
+|---|---|---|---:|
+| Hang Glider | 4 harpy plumes, 2 leather, 2 sticks | nothing | 432 |
+| Wasp Wings | 4 silk cocoons, 1 wasp stinger | rain, snow, storms | 216 |
+| Dusk Wings | 6 phantom membrane, 1 eclipse shard | daylight under open sky | 432 |
+| Ember Wings | 4 salamander skins, 2 flame essences, 1 imp horn | cold, snow, blizzards | 432 |
+| Rime Wings | 6 rime crystals, 1 frost essence | heat | 324 |
+| Tempest Wings | 4 harpy plumes, 2 gale essences, 1 aurora shard, 1 herald sigil | nothing | 432 |
+
+**Tempest Wings**, the rarest, also flap: hold jump in the air to climb for a short charge. Landing refills it, and spending it all rests the wings for 10 seconds.
+
+## Materials from mobs
+
+Mobs drop 40 materials that turn into things you already use. A few examples:
+
+| Material | Turns into |
+|---|---|
+| Beeswax | Candles; waxes copper |
+| Birch Tar, Pine Pitch, Peat Brick | Fuel and torches |
+| Gale Feather, Vine Fang, Shark Tooth | Arrows |
+| Brass Fitting | Compass, spyglass or lockpick |
+| Saltpeter, Sulfur | Gunpowder and fire charges |
+| Salamander Skin, Newt Hide | Leather in a smoker |
+| Borer Plate | A turtle shell from five |
+
+See [Drops and artifacts](drops.md) for what each mob drops, and [Items](../items/index.md) for every material.
+
+## Season and weather items
+
+Clothing, instruments, footwear and the umbrella change how weather and temperature affect you; see [Temperature and clothing](temperature.md).
 
 ## See also
 
-- [World events](world-events.md)
 - [Skills and professions](skills.md)
+- [Enchanting and class scrolls](enchanting.md)
+- [World events](world-events.md)
+- [Items](../items/index.md)
 - Source: [ucucraft-items](https://github.com/ucucraft/ucucraft-items)

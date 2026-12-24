@@ -15,9 +15,9 @@ nav = [
   { "Home" = "index.md" },
   { "Guide" = [
     "mechanics/index.md",
-    { "Getting started" = [{ "Logging in" = "mechanics/logging-in.md" }, { "Help and tickets" = "mechanics/help.md" }, { "Combat rules" = "mechanics/combat-rules.md" }] },
+    { "Getting started" = [{ "Logging in" = "mechanics/logging-in.md" }, { "Help and tickets" = "mechanics/help.md" }, { "Combat rules" = "mechanics/combat-rules.md" }, { "Commands" = "mechanics/commands.md" }] },
     { "The world" = [{ "The Sundered Sea" = "mechanics/sundered-sea.md" }, { "Seasons and weather" = "mechanics/seasons-and-weather.md" }, { "Temperature and clothing" = "mechanics/temperature.md" }, { "World events" = "mechanics/world-events.md" }] },
-    { "Living off the land" = [{ "Farming" = "mechanics/farming.md" }, { "Natural resources" = "mechanics/natural-resources.md" }, { "Ores and equipment" = "mechanics/ores-and-equipment.md" }, { "Loot chests" = "mechanics/loot-chests.md" }, { "Skills and professions" = "mechanics/skills.md" }, { "Enchanting and class scrolls" = "mechanics/enchanting.md" }] },
+    { "Living off the land" = [{ "Farming" = "mechanics/farming.md" }, { "Natural resources" = "mechanics/natural-resources.md" }, { "Ores and equipment" = "mechanics/ores-and-equipment.md" }, { "Loot chests" = "mechanics/loot-chests.md" }, { "Skills and professions" = "mechanics/skills.md" }, { "Enchanting and class scrolls" = "mechanics/enchanting.md" }, { "Fishing" = "mechanics/fishing.md" }] },
     { "Countries" = [{ "Countries and eras" = "mechanics/countries.md" }, { "Country paths" = "mechanics/paths.md" }, { "Relics and the shrine" = "mechanics/shrine.md" }] },
   ] },
   { "Creatures" = [
