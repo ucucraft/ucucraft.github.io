@@ -42,8 +42,8 @@ Each country has a shared vault of three pages (`/country vault` or Treasury in 
 
 - `/country ally invite <country>` proposes an alliance (the other leader answers with `/country ally accept`), `/country war <country>` declares war and `/country peace <country>` offers peace. The Diplomacy screen in the menu does the same. Wars and alliances are announced to the server.
 - Allies may build and use doors on each other's land, but not open chests. A leader changes that per ally with `/country ally access <country> <none|doors|build|containers>`. Allies never count as raiders.
-- Land is **open** to raiders only while one of its citizens (not away from the keyboard) is on it or within 3 chunks, and for 5 minutes after the last leaves. Then outsiders may break and place blocks and use doors; chests stay locked. Citizens hear when someone intrudes.
-- A new country has 72 hours of grace, a raided country a 2-hour shield, and raid damage is put back 30 minutes after the raid. A crafted breach charge breaks into closed land too, but never chests.
+- Land is **open** to raiders only while one of its citizens (not away from the keyboard) is on it or within 7 chunks, and for 5 minutes after the last leaves. Then outsiders may break and place blocks and use doors; chests stay locked. Citizens hear when someone intrudes.
+- A new country has 72 hours of grace, a raided country a 2-hour shield, and raid damage is put back 30 minutes after the raid. A crafted breach charge breaks blocks on open land, where plain TNT does nothing, but never chests. While every citizen is away or AFK the land is closed and a charge just fizzles.
 - Griefing lowers your **social rating**, which comes back with time, defending and peace. It lengthens or shortens grace and shields. `/country raid` shows your land's state and `/country rating` a player's rating.
 
 ## Alliances
