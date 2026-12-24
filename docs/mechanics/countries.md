@@ -75,6 +75,22 @@ An era unlocks **crafting**. Gear you loot or take from a fallen enemy works wha
 | Age of Relics | Maces, wind charges, tridents, conduits, totems, enchanted golden apples |
 | Netherite Age | Netherite gear, beacons, elytra, end crystals, shulker boxes |
 
+### Buildings
+
+Seven eras also ask for a building. Build it on your country's land, stand inside and type `/country building` (or press **Check building** on the era screen). The room has to be closed in: walls, a roof and doors in the doorways. Rooms joined by open doorways count as one building. Floor tiles are the room's floor area, furniture included. `/country building info` lists what the next one needs.
+
+| To reach | Building | Needs | Checked |
+|---|---|---|---|
+| Settlement | Hut | 6 floor tiles, bed, door, crafting table | at once |
+| Foundry Age | Workshop | crafting table, 2 furnaces, a work station (loom, smoker, fletching or cartography table, composter), 2 glass, 2 lights | at once |
+| Iron Age | Forge | blast furnace, smithing table, grindstone, walls, floor and roof 60% stone or brick | at once |
+| Age of Mechanisms | 2 Townhouses | each: 24 floor tiles, 2 beds, 4 glass, a chest or barrel | at once |
+| Golden Age | Town Hall | 48 floor tiles, bell, 2 banners, 6 glass, 50% stone or brick | by staff |
+| Age of Gunpowder | Library | 15 bookshelves, lectern, enchanting table | by staff |
+| Netherite Age | Citadel | 96 floor tiles, heavy core, enchanting table, 15 bookshelves, brewing stand, ender chest, 70% stone or brick | by staff |
+
+The small buildings count the moment the check passes. The Town Hall, Library and Citadel have to pass the same check, and then a [ticket](help.md) opens for staff, who come and look at the building before they approve it. You'll be told when they decide.
+
 The era also sets what [artifacts](drops.md#artifacts) your citizens find (stone, copper, iron or diamond) and how many shrine slots the country has. The full payment table is in the [progression guide](https://github.com/ucucraft/ucucraft-map/blob/main/PROGRESSION.md).
 
 ## Paths and relics
