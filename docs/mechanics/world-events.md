@@ -6,9 +6,9 @@ Now and then the world turns: eclipses, blood moons, volcanic eruptions, tsunami
 
 You cannot open the Nether yourself. An obsidian frame will not light, and portals from before do not work. Instead, a **Nether rift** opens every three hours or so, give or take half an hour, and stays open for **20 minutes**.
 
-- **Finding it.** When it opens, chat gives its coordinates; if you join later, you are told on login. It stands on dry land in the wilderness, 400 to 3,000 blocks from spawn and away from every country's land, under a tall column of purple sparks. The map marks it too.
-- **Going through.** Walk into the portal and you arrive in front of its other end in the Nether. Walk into that one to come back. Nobody can break, block, flood or blow up either end.
-- **Getting out in time.** A boss bar counts down in the Nether and near the portal. In the Nether you are warned 5 minutes, 1 minute, 30 seconds and 10 seconds before it closes, with the coordinates of the way back.
+- **Finding it.** Chat gives its coordinates 10 minutes, 5 minutes and 1 minute before it opens, and again when it does; if you join later, you are told on login. It stands on dry land in the wilderness, 400 to 3,000 blocks from spawn and away from every country's land, as a giant purple tear, 40 blocks tall, between curtains of purple light. The map marks it too.
+- **Going through.** Walk into its foot and you arrive in front of its other end in the Nether. Walk into that one to come back. Nobody can break, block, flood or blow up either end.
+- **Getting out in time.** A boss bar counts down in the Nether and near the rift, and the tear narrows in the last minute. In the Nether you are warned 5 minutes, 1 minute, 30 seconds and 10 seconds before it closes, with the coordinates of the way back.
 - **Left behind.** Whoever is still in the Nether when the rift closes dies, and everything they carry stays there. If you log out in the Nether, you die the next time you log in while no rift is open. A respawn anchor in the Nether only works while a rift is open; otherwise you respawn at the world spawn.
 - **Restarts.** If the server restarts while a rift is open, everyone in the Nether is brought back to the overworld end first.
 
