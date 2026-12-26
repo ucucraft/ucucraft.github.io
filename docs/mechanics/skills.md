@@ -18,7 +18,7 @@ You earn class XP only from your own class's work. Each gain shows on the action
 | Hunter | Killing hostile mobs or wild animals with your own arrows (4), reforging a bow (25) |
 | Thief | Picking a lock (15), picking a pocket (20), killing a hostile mob by hand while sneaking (3) |
 | Blacksmith | Forging a modifier with the hammer (25), clearing a bad modifier (10) |
-| Runesmith | Carving a rune (30, or 15 for a partial), copying a rune (20), stripping a curse (15), moving a rune (20) |
+| Runesmith | Each level the trim table adds (10), copying a template (20), stripping a curse (15) |
 
 Mobs from spawners, trial spawners, spawn eggs, commands or breeding give no XP, so mob farms can't level a class. Killing players gives nothing.
 
@@ -49,7 +49,7 @@ Levels make you better at your class. The tree decides **what kind** of Warrior 
 | Hunter | Mark Prey (2) → Fleet Foot (3) → Predator's Rush (4) → Hawk Eye (5) · Ready Crossbow (3) · Slowing Arrows (2) → Steady Aim (3) → Stacking Hits (4) |
 | Thief | Backstab (2) → Light Feet (4) · Smoke Screen (3) → Ghost (5) · Quiet Picks (2) → Pickpocket (3) → Deep Pockets (4); Ghost **or** Deep Pockets |
 | Blacksmith | Steady Hand (2) → Masterwork (4) → Grandmaster (5) · Tempered Skin (3) · Anvil Born (2) → Miner's Grip (3) |
-| Runesmith | Gear Runes (2) → Resonance (4) · Copy Templates (2) → Move Runes (3) · Strip Curses (3) → Upgrade Runes (4) → Runeweaver (5) |
+| Runesmith | Gear Trims (2) → Resonance (4) · Copy Templates (2) → Thrifty Hands (3) · Strip Curses (3) → Practised Hand (4) → Runeweaver (5) |
 
 Hawk Eye needs all 4 points down one line, and Runeweaver needs 3.
 
@@ -86,7 +86,7 @@ Craft a reusable hammer from five iron ingots and two sticks: three ingots on to
 
 ### Runesmith
 
-Anyone can enchant to level I. A Runesmith carves higher levels with templates at a smithing table by winning a memory minigame; losing curses the item. Runesmiths also copy templates, move runes and strip curses. See [Enchanting and class scrolls](enchanting.md) for caps, templates and carving.
+Anyone can enchant to level I. A Runesmith stacks templates on gear at the trim table (sneak and right-click an enchanting table): each template adds trim points, from 1 at level 1 to 3 at level 5, and every whole point is a level up to the trim cap, III for Sharpness, Power and Protection. Runesmiths also copy templates and strip curses. See [Enchanting and class scrolls](enchanting.md) for caps, templates and the skill tree.
 
 ## Commands
 
@@ -101,7 +101,7 @@ Anyone can enchant to level I. A Runesmith carves higher levels with templates a
 
 ## See also
 
-- [Enchanting and class scrolls](enchanting.md): caps, templates, carving and where scrolls drop
+- [Enchanting and class scrolls](enchanting.md): caps, templates, the trim table and where scrolls drop
 - [Ores and equipment](ores-and-equipment.md)
 - [Countries and eras](countries.md)
 - Source: [ucucraft-skills](https://github.com/ucucraft/ucucraft-skills)
