@@ -23,7 +23,7 @@ Twelve crops grow on farmland across the Sundered Sea: rice and tea in the warm 
 
 ## Seeds and planting
 
-- Breaking grass or ferns sometimes drops the seed of a crop that's at home there. Crops from a kindred belt drop a quarter as often.
+- Breaking grass, dry grass, dead bushes or ferns sometimes (12%) drops the seed of a crop that's at home there. Crops from a kindred belt drop a quarter as often.
 - Right-click farmland with seeds to plant. Planting is refused where the crop is foreign; away from home the action bar warns that it will be slow.
 
 ## Growing
