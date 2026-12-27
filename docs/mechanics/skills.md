@@ -8,6 +8,8 @@ Right-click a class scroll to learn its class; the scroll is used up. A differen
 
 Each class has its own scroll: parchment on two wooden rods, sealed in the class colour (red Warrior, green Hunter, purple Thief, orange Blacksmith, blue Runesmith).
 
+Wrong scroll? Throw it into [shimmer](ores-and-equipment.md) and it turns into the next one: Warrior → Hunter → Thief → Blacksmith → Runesmith → Warrior. A stack turns all at once.
+
 ## Levels and the era cap
 
 You earn class XP only from your own class's work. Each gain shows on the action bar.
