@@ -92,7 +92,7 @@ On another country's land, its citizens normally get an anonymous "someone is in
 
 ### Blacksmith
 
-Craft a reusable hammer from five iron ingots and two sticks: three ingots on top, ingot–stick–ingot in the middle, a stick in the bottom centre. Hold a weapon, tool or armour piece in the main hand and the hammer in the off hand, then sneak and right-click an anvil.
+Craft a reusable hammer from five iron ingots and two sticks: three ingots on top, ingot–stick–ingot in the middle, a stick in the bottom centre. Hold a weapon, spear, tool or armour piece in the main hand and the hammer in the off hand, then sneak and right-click an anvil.
 
 **Hammering is a game of four strikes.** A marker runs along the bar above your hotbar. Left-click while it is on the orange zone for a good strike, on the yellow middle for a perfect one. The zone shrinks and the marker speeds up. The better you strike, the more stars:
 
@@ -110,6 +110,18 @@ Levels 1 and 2 can reach ★★, level 3 ★★★ and level 4 ★★★★. A s
 | Weapons | damage +1.8 or +2.3, attack speed +0.4, reach +0.55 blocks, stronger sweeps, more knockback |
 | Tools | digging 35% faster, reach +2 blocks, faster digging under water, walking 18% faster, faster swings and digging |
 | Armour, each piece | armour +1.2, health +2, walking 6% faster, softer falls, less knockback, better diving, shorter burning, faster sneaking |
+
+**Spears** have seven modifiers of their own, from one star to four:
+
+| Modifier | What it does | How often |
+|---|---|---|
+| Phalanx | 8 to 30% less knockback | common |
+| Vanguard | You walk 3 to 10% faster | common |
+| Pointed | +0.5 to 1.7 jab damage | uncommon |
+| Darting | Jabs faster | uncommon |
+| Poised | A lowered spear can hit 0.1 to 0.25 s sooner | uncommon |
+| Long-shafted | +0.25 to 0.75 blocks of reach | rare |
+| Jousting | +8 to 24% damage from a charge | rare |
 
 ### Runesmith
 

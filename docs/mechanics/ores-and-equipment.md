@@ -33,7 +33,19 @@ I . I     n I n       n . n     I . I
 
 ## Rose gold
 
-Craft a **Raw Rose Gold Alloy** from raw iron, raw gold and raw copper (shapeless), then smelt it into a **Rose Gold Ingot**. Ingots make a full armour set between iron and diamond. Your country's era decides what you can craft; see [Countries and eras](countries.md#eras).
+Craft a **Raw Rose Gold Alloy** from raw iron, raw gold and raw copper (shapeless), then smelt it into a **Rose Gold Ingot**. Ingots make a full armour set between iron and diamond, and with sticks a sword, spear, axe, pickaxe, shovel and hoe in the usual shapes.
+
+| | Iron | Rose gold | Diamond |
+|---|:---:|:---:|:---:|
+| Uses | 250 | **750** | 1561 |
+| Digging speed | 6 | **7** | 8 |
+| Sword damage | 6 | **6.5** | 7 |
+| Spear damage | 3 | **3.5** | 4 |
+| Pickaxe damage | 4 | **4.5** | 5 |
+
+The axe hits for 9 like both of them, a little faster than iron. Rose gold can't mine obsidian or anything else that needs diamond. Mend it with gold ingots on an anvil.
+
+Your country's era decides what you can craft; see [Countries and eras](countries.md#eras).
 
 ## Tools
 
