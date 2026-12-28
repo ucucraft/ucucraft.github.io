@@ -19,14 +19,27 @@ The regional kits are built in the style of the land they come from. See every s
 
 ## Custom ships
 
-From the **Diamond Age** you can build your own:
+From the **Iron Age** you can build your own:
 
 1. Build a hull from allowed blocks: wood, metal and functional blocks. Stone, dirt and other natural blocks aren't allowed.
-2. Craft a **Ship's Wheel** and place it on the hull.
+2. Craft a **Ship's Wheel** (four copper ingots, an iron block, an iron ingot and a lead) and place it on the hull.
 3. Right-click the wheel and press **Assemble**. The blocks become a moving ship.
 4. To stop for good, right-click where the wheel is and **Disassemble**; the blocks go back into the world.
 
-How big a custom ship can be depends on your era: 200 blocks in the Diamond Age, 500 in the Age of Relics and 1000 in the Netherite Age. Heavy hulls sit lower in the water. Glowstone, end rods and other light-giving blocks act as floats, and enough of them make an airship; propellers and thrusters can lift a hull too.
+How big a custom ship can be depends on your era:
+
+| Era | Most blocks |
+|---|---|
+| Iron Age | 100 |
+| Age of Mechanisms | 200 |
+| Golden Age | 300 |
+| Age of Letters | 400 |
+| Age of Gunpowder | 550 |
+| Diamond Age | 700 |
+| Age of Relics | 1000 |
+| Netherite Age | 1500 |
+
+Heavy hulls sit lower in the water. Glowstone, end rods and other light-giving blocks act as floats, and enough of them make an airship; propellers and thrusters can lift a hull too.
 
 ## Sailing
 
