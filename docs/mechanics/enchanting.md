@@ -143,7 +143,7 @@ The curses have no template.
 
 A class scroll is a glinting scroll that teaches one profession. Right-click it to learn the class; the scroll is used up. You can have one class at a time. A different scroll switches you to its class at level 1, and `/skills class remove` forgets your class. `/skills class` opens the class menu: your class, level, XP and Warrior stance, and a page for each class with what it learns at each level and where its scrolls come from. You can forget your class there too.
 
-Each class has its own scroll: parchment on two wooden rods, sealed in the class's colour (red Warrior, green Hunter, purple Thief, orange Blacksmith, blue Runesmith).
+Each class has its own scroll: parchment on two wooden rods, sealed in the class's colour (red Warrior, green Hunter, purple Thief, orange Blacksmith, light blue Runesmith, teal Fisher, sand Traveller, pink Cook, deep blue Harpooner).
 
 | Class | What it does |
 |---|---|
@@ -152,25 +152,34 @@ Each class has its own scroll: parchment on two wooden rods, sealed in the class
 | Thief | Safe falls when sneaking, extra damage on sneak attacks from behind, a smoke screen, and a late or silent alert when entering another country's land. Lockpicking and pickpocketing are switched off for now. |
 | Blacksmith | Forges modifiers onto weapons, tools and armor with a hammer at an anvil. |
 | Runesmith | The enchanter: the trim table and two-item anvil work, as described above. |
+| Harpooner, Fisher, Cook, Traveller | See [Skills](skills.md#harpooner). |
 
 ### Where scrolls come from
 
 | Source | Chance | Which class |
 |---|---|---|
-| Regional variant kill | 0.8% per kill, doubling at local difficulty 100 | The land's own profession (below) |
+| Regional variant kill | 0.8% and 0.5% per kill, doubling at local difficulty 100 | The land's two professions (below) |
+| Tsunami mob kill | 1% | Harpooner |
 | War band mob kill | 1.2% Warrior and 1.2% Hunter per mob | Warrior or Hunter |
 | Pirate brig coffer | 5% | Warrior |
-| Fishing treasure | 4% of treasure catches | Any of the five, or the local ones (below) |
+| Fishing treasure | 4% of treasure catches | Any of the nine, or the local ones (below) |
 
 | Land | Scroll from its variants |
 |---|---|
-| Heartland, Glacier, Dunesea | Blacksmith |
-| Westwood, Snowpine, Shiverfjord, Verdhollow | Hunter |
-| Silverbirch, Palehollow, Geodehaven | Runesmith |
-| Stormcrown, Aurum | Warrior |
-| Blackmere, Wreckers | Thief |
+| Heartland | Blacksmith, Cook |
+| Glacier | Blacksmith, Fisher |
+| Dunesea | Blacksmith, Traveller |
+| Westwood, Snowpine | Hunter, Traveller |
+| Shiverfjord | Hunter, Fisher |
+| Verdhollow | Hunter, Cook |
+| Silverbirch, Geodehaven | Runesmith, Traveller |
+| Palehollow | Runesmith, Cook |
+| Stormcrown | Warrior, Harpooner |
+| Aurum | Warrior, Cook |
+| Blackmere | Thief, Fisher |
+| Wreckers | Thief, Harpooner |
 
-Fishing gives a local scroll in some waters: Wreckers (Thief), Shiverfjord and the Floes (Hunter), Lanternport (Runesmith or Thief), Coralmere (Runesmith) and the Skerry (Thief or Warrior). Anywhere else it can be any class.
+Fishing gives a local scroll in some waters: Wreckers (Thief or Harpooner), Shiverfjord (Hunter or Fisher), the Floes (Hunter or Harpooner), Lanternport (Runesmith, Thief or Traveller), Coralmere (Runesmith or Fisher) and the Skerry (Thief, Warrior or Harpooner). Anywhere else it can be any class.
 
 !!! note "Class levels"
     A class levels up from its own work, up to level 5 within your country's era: a Runesmith earns XP for each level the trim table adds, each template copied and each curse removed. Every level gives a skill point for the class's skill tree.

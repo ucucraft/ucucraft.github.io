@@ -14,6 +14,17 @@ Players found countries that claim land, share a vault and deal with each other 
 
 From the top: **Leader**, **Noble**, **Citizen** and **Rookie**. New members join as rookies. Nobles may invite, exile, promote, claim land and take from the vault, citizens may invite, and rookies may do none of these. `/country promote` and `/country demote` move a citizen ranked below you one step; `/country kick` exiles one.
 
+## The crown
+
+Only a country's **leader** can wear the crown. On anyone else it comes off, so a captured crown is a trophy until you lead a country yourself. Craft it from four raw gold and an amethyst shard:
+
+```
+G A G
+G . G
+```
+
+It is a mark of rank and gives no boosts. Right-click with it to wear it from the wardrobe, over your real helmet, or put it in the helmet slot, where it protects like an ordinary golden helmet.
+
 ## Land
 
 - `/country claim` claims the chunk you stand in, and `/country map` opens the land map, where you can claim and release chunks up to 7 away. New claims must touch the country's land.

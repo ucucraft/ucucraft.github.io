@@ -22,7 +22,14 @@ Armour values follow one ladder. Vanilla pieces are updated the moment you wear 
 | Gold | vanilla | | | | | Haste and Speed |
 | Diamond, Netherite | vanilla | | | | | |
 
-Chainmail can be crafted from iron ingots and nuggets.
+Chainmail can be crafted from iron ingots (I) and iron nuggets (n) from the Iron Age on:
+
+```
+Helmet    Chestplate  Leggings  Boots
+n n n     I . I       I I I     . . .
+I . I     n I n       n . n     I . I
+. . .     n n n       n . n     n . n
+```
 
 ## Rose gold
 
@@ -31,8 +38,10 @@ Craft a **Raw Rose Gold Alloy** from raw iron, raw gold and raw copper (shapeles
 ## Tools
 
 - **Blacksmith hammer**: five iron ingots and two sticks. Only a Blacksmith can craft it; it forges modifiers onto gear at an anvil. See [Skills](skills.md#blacksmith).
+- **Harpoons**: early tridents. Two ingots on top (middle and right), stick and ingot in the middle row (middle and right), a stick at the bottom left. Both are crafted from the Iron Age on. A **copper harpoon** stabs for 5 and hits for 5 when thrown, an **iron harpoon** for 7 and 6.5; a trident does 9 and 8. In a [Harpooner's](skills.md#harpooner) hand they strike as fast as a sword.
 - **Lockpick**: a Thief's tool for picking locked containers. Brass fittings from mobs make it cheaper.
-- **Shimmer Bucket**: pours a still, glowing pool that doesn't spread. Anyone who falls in is lifted out by Levitation. Items thrown in **come apart into their ingredients**, scaled by durability (one iron ingot gives nine nuggets). Items without a recipe come back washed of their enchantments and trims. Curses stay. A bucket scoops the pool back up.
+- **Stonecutter**: also cuts logs, bark and planks into planks, stairs, slabs, fences, buttons, sticks and stripped wood. Every cut has a 20% chance of one more of the result.
+- **Shimmer Bucket**: pours a still, glowing pool that doesn't spread. Anyone who falls in is lifted out by Levitation. Items thrown in **come apart into their ingredients**, scaled by durability (one iron ingot gives nine nuggets). Anything a stonecutter can make floats back whole. Items without a recipe come back washed of their enchantments and trims. Curses stay. A bucket scoops the pool back up.
 
 ## Wings
 
