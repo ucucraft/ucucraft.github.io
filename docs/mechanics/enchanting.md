@@ -7,7 +7,7 @@ Anyone can enchant, but only to level I. Going higher takes a **Runesmith**, a p
 | Way | Who | How high | How |
 |---|---|---|---|
 | Ordinary enchanting | everyone | **I** | The lapis enchanting table, loot, fishing and mob drops all stop at level I. You can still get several compatible enchantments on one item. |
-| Trim table | Runesmith | Up to the **trim cap**: III for Sharpness, Power and Protection | Sneak and right-click an enchanting table with an empty hand. Pick the gear, then a template. Templates stack, and each one adds **trim points** to its enchantment. |
+| Trim table | Runesmith | Up to the **trim cap**: III for Sharpness, Power and Protection | Sneak and right-click an enchanting table with an empty hand. In the Ench Table screen, click the gear and a template in your inventory, then the result. Templates stack, and each one adds **trim points** to its enchantment. |
 
 Smithing tables only put cosmetic trims on armor, for everyone.
 
@@ -43,7 +43,7 @@ Gear above a cap, such as an old Sharpness V or Protection IV, is lowered to the
 |---|---|---|
 | Trims | 1 | The trim table on armor |
 | Gear Trims | 2 | The trim table on weapons, tools, bows, tridents, rods and shields |
-| Copy Templates | 2 | Copy a template: 3 emeralds, 1 diamond and a trim material. A better material gives fewer copies, from 5 down to 1, and a copy can't be copied again |
+| Copy Templates | 2 | Copy a template in a crafting table: the template, 3 emeralds, 1 diamond and a trim material, in any order. The template stays. The material of the first copy sets how many it allows: copper or iron 5, gold or lapis 4, redstone or amethyst 3, emerald or quartz 2, diamond or netherite 1. A copy can't be copied again |
 | Thrifty Hands | 3 | A quarter of trims leave the template unused |
 | Strip Curses | 3 | Remove Curse of Binding and Curse of Vanishing from an item |
 | Resonance | 4 | A 15% chance for trimmed gear to act one level higher |
