@@ -4,7 +4,7 @@ Professions are optional. A class scroll makes you a specialist: a **Warrior**, 
 
 ## Getting a class
 
-Right-click a class scroll to learn its class; the scroll is used up. A different scroll switches you to that class at level 1, and `/skills class remove` forgets your class. Scrolls drop from mobs, events, pirates and fishing; see [where scrolls come from](enchanting.md#where-scrolls-come-from).
+Right-click a class scroll to learn its class; the scroll is used up. Clicking a bed, chest, door or other usable block opens the block instead. A different scroll switches you to that class at level 1, and `/skills class remove` forgets your class. Scrolls drop from mobs, events, pirates and fishing; see [where scrolls come from](enchanting.md#where-scrolls-come-from).
 
 Each class has its own scroll: parchment on two wooden rods, sealed in the class colour (red Warrior, green Hunter, purple Thief, orange Blacksmith, light blue Runesmith, teal Fisher, sand Traveller, pink Cook, deep blue Harpooner).
 

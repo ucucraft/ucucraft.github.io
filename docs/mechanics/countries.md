@@ -79,10 +79,10 @@ An era unlocks **crafting**. Gear you loot or take from a fallen enemy works wha
 | Foundry Age | Blast furnaces, stonecutters, smithing tables, grindstones, bells, the blacksmith hammer |
 | Iron Age | Iron and chainmail gear, shields, anvils, buckets, saddles, harnesses, lockpicks, the iron rod |
 | Age of Mechanisms | Redstone, rails and minecarts, crossbows, compasses |
-| Golden Age | Gold gear, golden apples, clocks, brewing stands, rose gold, the gilded rod |
+| Golden Age | Gold gear, golden apples, clocks, brewing stands, rose gold, obsidian (mined with a rose gold pickaxe), the gilded rod |
 | Age of Letters | Books, bookshelves, lecterns, enchanting tables, maps, name tags |
 | Age of Gunpowder | TNT, fireworks, fire charges, breach charges |
-| Diamond Age | Diamond gear, obsidian, ender chests, jukeboxes, the deep-sea rod, shimmer buckets |
+| Diamond Age | Diamond gear, ender chests, jukeboxes, the deep-sea rod, shimmer buckets |
 | Age of Relics | Maces, wind charges, tridents, conduits, totems, enchanted golden apples |
 | Netherite Age | Netherite gear, beacons, elytra, end crystals, shulker boxes |
 

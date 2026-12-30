@@ -43,7 +43,7 @@ Craft a **Raw Rose Gold Alloy** from raw iron, raw gold and raw copper (shapeles
 | Spear damage | 3 | **3.5** | 4 |
 | Pickaxe damage | 4 | **4.5** | 5 |
 
-The axe hits for 9 like both of them, a little faster than iron. Rose gold can't mine obsidian or anything else that needs diamond. Mend it with gold ingots on an anvil.
+The axe hits for 9 like both of them, a little faster than iron. A rose gold pickaxe also mines **obsidian**, which the enchanting table needs. Nothing else that needs diamond gives way to it. Mend it with gold ingots on an anvil.
 
 Your country's era decides what you can craft; see [Countries and eras](countries.md#eras).
 
