@@ -23,7 +23,7 @@ You earn class XP only from your own class's work. Each gain shows on the action
 | Enchanter | Enchanting at the table (6, 12 or 18 by the button), putting a book on gear in an anvil (8), moving an enchantment to a book (5), stripping a curse (15) |
 | Harpooner | Killing hostile mobs with a trident or harpoon, in the hand or thrown (4) |
 
-Mobs from spawners, trial spawners, spawn eggs, commands or breeding give no XP, so mob farms can't level a class. Killing players gives nothing.
+Mobs from spawners, trial spawners, spawn eggs, commands or breeding give no XP, so mob farms can't level a class. Custom mobs count like any other: regional mobs, pirates, invaders and hostile sea monsters. Killing players gives nothing.
 
 Levels need 200, 320, 512 and 819 XP, 1851 in all from level 1 to 5. Your country's era sets the highest level you can reach:
 
