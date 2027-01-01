@@ -16,6 +16,7 @@ Every command a player can use, by system. Most of them also have a button in a 
 | `/country promote` · `demote` · `kick <player>` | Move a lower-ranked citizen one rank, or exile them |
 | `/country flag` · `/country flag design …` | Set the flag from the banner in hand, or design one (leader) |
 | `/country claim [x z]` · `/country unclaim [x z]` | Claim or release a chunk |
+| `/country move` | Path of War only: carry your land to where the leader stands |
 | `/country map` | The land map |
 | `/country vault` · `/country vault trust <player>` | The shared vault · let a citizen take from it |
 | `/country era` | Era progress and what the next era needs |
