@@ -28,8 +28,24 @@ It is a mark of rank and gives no boosts. Right-click with it to wear it from th
 ## Land
 
 - `/country claim` claims the chunk you stand in, and `/country map` opens the land map, where you can claim and release chunks up to 7 away. New claims must touch the country's land.
-- A country starts with 16 chunks plus 4 per member. Eras, [paths](paths.md) and the Bog Lantern [relic](shrine.md) add more.
+- Your era sets how many chunks the country may hold: a base, plus some for every member (table below). Members past the tenth bring one chunk less each. [Paths](paths.md) and the Bog Lantern [relic](shrine.md) add more.
+- A **Border Stone** adds one more chunk for good. Any citizen can craft one from mob drops, by any of five recipes (earth, sea, sky, war or fire), and right-click it on the country's land. A country can set two for every era it has reached, up to 24. Sneak and right-click to see the borders around you instead.
 - Claimed land is protected: outsiders can't build, break, open chests or use doors there while it is closed.
+
+| Era | Base | Each member | Alone | 5 members | 10 members |
+|---|---:|---:|---:|---:|---:|
+| Stone Age | 6 | 1 | 7 | 11 | 16 |
+| Settlement | 9 | 1 | 10 | 14 | 19 |
+| Copper Age | 12 | 3 | 15 | 27 | 42 |
+| Foundry Age | 15 | 3 | 18 | 30 | 45 |
+| Iron Age | 18 | 3 | 21 | 33 | 48 |
+| Age of Mechanisms | 22 | 3 | 25 | 37 | 52 |
+| Golden Age | 26 | 4 | 30 | 46 | 66 |
+| Age of Letters | 30 | 4 | 34 | 50 | 70 |
+| Age of Gunpowder | 34 | 4 | 38 | 54 | 74 |
+| Diamond Age | 40 | 4 | 44 | 60 | 80 |
+| Age of Relics | 46 | 5 | 51 | 71 | 96 |
+| Netherite Age | 54 | 5 | 59 | 79 | 104 |
 
 ### Outposts
 
@@ -88,7 +104,7 @@ An era unlocks **crafting**. Gear you loot or take from a fallen enemy works wha
 
 ### Buildings
 
-Seven eras also ask for a building. Build it on your country's land, stand inside and type `/country building` (or press **Check building** on the era screen). The room has to be closed in: walls, a roof and doors in the doorways. Rooms joined by open doorways count as one building. Floor tiles are the room's floor area, furniture included. `/country building info` lists what the next one needs.
+Most eras also ask for a building. Build it on your country's land, stand inside and type `/country building` (or press **Check building** on the era screen). The room has to be closed in: walls, a roof and doors in the doorways. Rooms joined by open doorways count as one building. Floor tiles are the room's floor area, furniture included. `/country building info` lists what the next one needs.
 
 | To reach | Building | Needs | Checked |
 |---|---|---|---|
@@ -98,9 +114,12 @@ Seven eras also ask for a building. Build it on your country's land, stand insid
 | Age of Mechanisms | 2 Townhouses | each: 24 floor tiles, 2 beds, 4 glass, a chest or barrel | at once |
 | Golden Age | Town Hall | 48 floor tiles, [bell](#crafting-a-bell), 2 banners, 6 glass, 50% stone or brick | by staff |
 | Age of Gunpowder | Library | 15 bookshelves, lectern, enchanting table | by staff |
-| Netherite Age | Citadel | 96 floor tiles, heavy core, enchanting table, 15 bookshelves, brewing stand, ender chest, 70% stone or brick | by staff |
+| Diamond Age | Armoury | 48 floor tiles, anvil, smithing table, grindstone, 6 chests or barrels, 8 lights, an iron door, 60% stone or brick | at once |
+| Age of Relics | Observatory | 64 floor tiles, 32 glass, 24 copper blocks, lectern, 12 bookshelves, 8 lights, 40% stone or brick | by staff |
+| Netherite Age | Sanctum | 80 floor tiles, 24 obsidian, 9 iron, gold, diamond or emerald blocks, 2 brewing stands, 16 lights, 60% stone or brick | by staff |
+| Netherite Age | Citadel | 144 floor tiles, heavy core, enchanting table, 30 bookshelves, brewing stand, ender chest, anvil, 4 banners, 4 beds, 70% stone or brick | by staff |
 
-The small buildings count the moment the check passes. The Town Hall, Library and Citadel have to pass the same check, and then a [ticket](help.md) opens for staff, who come and look at the building before they approve it. You'll be told when they decide.
+The small buildings count the moment the check passes. The Town Hall, Library, Observatory, Sanctum and Citadel have to pass the same check, and then a [ticket](help.md) opens for staff, who come and look at the building before they approve it. You'll be told when they decide.
 
 ### Crafting a bell
 
@@ -111,6 +130,8 @@ The Town Hall needs a bell. There are no villagers here to sell you one, so craf
 | | Stick | |
 | Gold ingot | Gold ingot | Gold ingot |
 | Gold ingot | Gold nugget | Gold ingot |
+
+From the Diamond Age on, an era also asks for **trophies**: drops of the sea's own beasts, such as golem cores, essences or serpent scales, put into the vault. Any one kind from the list is enough.
 
 The era also sets what [artifacts](drops.md#artifacts) your citizens find (stone, copper, iron or diamond) and how many shrine slots the country has. The full payment table is in the [progression guide](https://github.com/ucucraft/ucucraft-map/blob/main/PROGRESSION.md).
 

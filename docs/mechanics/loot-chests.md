@@ -12,7 +12,7 @@ Loot chests are set out across the map by staff and refill on their own. Find on
 
 ## What they hold
 
-Each chest draws from a loot table: from everyday supplies to treasure tables with gold, diamonds and server items such as lockpicks. Some tables use vanilla dungeon loot as their base.
+Each chest draws from a loot table: from everyday supplies to treasure tables with gold, diamonds and server items such as lockpicks. Some hold an armor trim or an enchanted book. Some tables use vanilla dungeon loot as their base.
 
 ## Rules
 

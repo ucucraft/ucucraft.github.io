@@ -50,7 +50,7 @@ Each 64-block patch of water holds a number of catches: 80 in the open sea, 20 i
 
 ## Treasure and sea charts
 
-Treasure can be a regional good, a rune template, a message in a bottle, a class scroll or a sea curio. Fishing is the only source of the **Angler** (Lure) and **Mariner** (Luck of the Sea) templates, and it also gives the other water templates. Some waters give a local [class scroll](enchanting.md#where-scrolls-come-from).
+Treasure can be a regional good, an armor trim or an enchanted book, a message in a bottle, a class scroll or a sea curio. The books are water enchantments at level I, and rarely Frost Walker or Mending, which [no enchanting table gives](enchanting.md#books-the-table-never-gives).
 
 Right-click a **message in a bottle** to turn it into a **sea chart** that marks a coffer 250 to 900 blocks away in unclaimed open water. Hold the chart for a compass on the action bar. Within 10 blocks the coffer appears on the sea floor with 3 to 5 treasure rolls. An emptied coffer disappears, and charts and coffers expire after a week.
 

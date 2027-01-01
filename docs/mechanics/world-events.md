@@ -36,6 +36,22 @@ These strike one place at a time. Chat announces them, and `/climate` shows what
 | **Heat wave / cold snap** | One climate belt, 900 blocks across | The temperature swings hard. You get a notice walking in and out |
 | **Meteor shower** | At night | Glowing meteors streak down and crater the ground with a meteorite of real rock. Protected land is left alone |
 
+## Invasions
+
+Very rarely, an army marches on a country. It can only happen from the Foundry Age on, while at least two citizens are at home, and never twice within three days. A warning comes first, then five waves with a bar at the top of the screen, and a warlord at the end.
+
+| Invasion | Extra reward |
+|---|---|
+| Frost | Frost Walker book, 50% |
+| Black Sails | Mending book, 60% |
+| Insects | Swift Sneak book, 40% |
+| Ember | Soul Speed book, 50% |
+| Stone | Wind Burst book, 40% |
+| Tide | Treasures of the sea |
+| Blood | Mending book, 50% |
+
+Everyone who defended is paid: a herald's sigil, sometimes a Mending book, and the invasion's own rewards. Invaders don't break your blocks. Want one now? Sneak and right-click with a [War Banner](ores-and-equipment.md#tools-from-mob-drops) on your own land.
+
 ## Event finds
 
 Some things only come from events:

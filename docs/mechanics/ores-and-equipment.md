@@ -55,6 +55,24 @@ Your country's era decides what you can craft; see [Countries and eras](countrie
 - **Stonecutter**: also cuts logs, bark and planks into planks, stairs, slabs, fences, buttons, sticks and stripped wood. Every cut has a 20% chance of one more of the result.
 - **Shimmer Bucket**: pours a still, glowing pool that doesn't spread. Anyone who falls in is lifted out by Levitation. Items thrown in **come apart into their ingredients**, scaled by durability (one iron ingot gives nine nuggets). Anything a stonecutter can make floats back whole. Items without a recipe come back washed of their enchantments and trims. Curses stay. A bucket scoops the pool back up.
 
+## Tools from mob drops
+
+Eleven tools are crafted from what custom mobs drop, and each has two uses. The recipe book shows the recipes. Your country's era decides when you can craft them.
+
+| Tool | First use | Second use | From |
+|---|---|---|---|
+| Venom Dagger | The first cut poisons | A cut into a poisoned enemy bursts the venom | Iron Age |
+| Frost Lantern | Water freezes under your feet | Monsters close to you slow down | Iron Age |
+| Tide Pearl | Underwater: breathe and swim fast for a minute | On land: put out fires and scald creatures of fire | Iron Age |
+| Golem Gauntlet | Right-click slams the ground and throws monsters up | In hand, nothing knocks you back | Age of Mechanisms |
+| Gale Horn | Right-click blows monsters and their arrows away | Sneaking: leap up and float down | Age of Mechanisms |
+| Miner's Lamp | Right-click outlines ores through rock | Sneaking: outlines monsters | Age of Mechanisms |
+| Ember Charm | Raw ore you mine comes out smelted | Fire goes out, and lava waits 8 seconds | Golden Age |
+| Bloom Staff | Right-click a field to grow it | Sneaking: heals people and animals near you | Golden Age |
+| War Banner | Right-click rallies your countrymates | Sneaking at home: calls an [invasion](world-events.md#invasions) and is used up | Age of Letters |
+| Border Stone | Raises your country's [chunk limit](countries.md) for good | Sneaking: shows the borders near you | Copper Age |
+| Path Charter | The leader leaves the country's [path](paths.md) to choose another | Sneaking: only takes the branch picks back | Diamond Age |
+
 ## Wings
 
 Six pairs of wings are worn in the chest slot like an elytra, but nothing pushes them: rockets do nothing and riptide won't launch you. They glide down from wherever you jump. Each is crafted from one mob family's drops, some fold in the wrong weather, and all repair with phantom membrane.

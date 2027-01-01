@@ -47,6 +47,7 @@ See [Country paths](paths.md).
 | Command | What it does |
 |---|---|
 | `/skills class` (or `/sk class`) | The class menu |
+| `/skills class choose <class>` | Pick a class if yours was removed |
 | `/skills class remove` | Forget your class |
 | `/skills stance [assault\|guard]` | The Warrior stance |
 | `/skills tree` · `/skills learn <skill>` · `/skills tree reset` | The skill tree in chat |

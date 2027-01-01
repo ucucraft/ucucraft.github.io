@@ -1,14 +1,14 @@
 # Skills and professions
 
-Professions are optional. A class scroll makes you a specialist: a **Warrior**, **Harpooner**, **Hunter**, **Thief**, **Blacksmith**, **Runesmith**, **Fisher**, **Cook** or **Traveller**. You have one class at a time. It levels from 1 to 5 as you do its work, and your country's era decides how far it can go.
+Professions are optional. A class scroll makes you a specialist: a **Warrior**, **Harpooner**, **Hunter**, **Thief**, **Blacksmith** or **Enchanter**. You have one class at a time. It levels from 1 to 5 as you do its work, and your country's era decides how far it can go.
 
 ## Getting a class
 
 Right-click a class scroll to learn its class; the scroll is used up. Clicking a bed, chest, door or other usable block opens the block instead. A different scroll switches you to that class at level 1, and `/skills class remove` forgets your class. Scrolls drop from mobs, events, pirates and fishing; see [where scrolls come from](enchanting.md#where-scrolls-come-from).
 
-Each class has its own scroll: parchment on two wooden rods, sealed in the class colour (red Warrior, green Hunter, purple Thief, orange Blacksmith, light blue Runesmith, teal Fisher, sand Traveller, pink Cook, deep blue Harpooner).
+Each class has its own scroll: parchment on two wooden rods, sealed in the class colour (red Warrior, green Hunter, purple Thief, orange Blacksmith, light blue Enchanter, deep blue Harpooner).
 
-Wrong scroll? Throw it into [shimmer](ores-and-equipment.md) and it turns into the next one: Warrior → Harpooner → Hunter → Thief → Blacksmith → Runesmith → Fisher → Cook → Traveller → Warrior. A stack turns all at once.
+Wrong scroll? Throw it into [shimmer](ores-and-equipment.md) and it turns into the next one: Warrior → Harpooner → Hunter → Thief → Blacksmith → Enchanter → Warrior. A stack turns all at once.
 
 ## Levels and the era cap
 
@@ -20,11 +20,8 @@ You earn class XP only from your own class's work. Each gain shows on the action
 | Hunter | Killing hostile mobs or wild animals with your own arrows (4), reforging a bow (25) |
 | Thief | Picking a lock (15), picking a pocket (20), killing a hostile mob by hand while sneaking (3) |
 | Blacksmith | Forging a modifier with the hammer (25), clearing a bad modifier (10) |
-| Runesmith | Each level the trim table adds (10), copying a template (20), stripping a curse (15) |
+| Enchanter | Enchanting at the table (6, 12 or 18 by the button), putting a book on gear in an anvil (8), moving an enchantment to a book (5), stripping a curse (15) |
 | Harpooner | Killing hostile mobs with a trident or harpoon, in the hand or thrown (4) |
-| Fisher | Landing a fish: common 3, uncommon 5, rare 9, epic 16, legendary 30; treasure 8 |
-| Cook | Harvesting a ripe crop (1), each piece of food taken out of a furnace or smoker (0.5) |
-| Traveller | Entering a 256×256 square of land for the first time (5), or again after a long way round (1) |
 
 Mobs from spawners, trial spawners, spawn eggs, commands or breeding give no XP, so mob farms can't level a class. Killing players gives nothing.
 
@@ -55,11 +52,8 @@ Levels make you better at your class. The tree decides **what kind** of Warrior 
 | Hunter | Mark Prey (2) → Fleet Foot (3) → Predator's Rush (4) → Hawk Eye (5) · Ready Crossbow (3) · Slowing Arrows (2) → Steady Aim (3) → Stacking Hits (4) |
 | Thief | Backstab (2) → Light Feet (4) · Smoke Screen (3) → Ghost (5) · Quiet Picks (2) → Pickpocket (3) → Deep Pockets (4); Ghost **or** Deep Pockets |
 | Blacksmith | Steady Hand (2) → Masterwork (4) → Grandmaster (5) · Tempered Skin (3) · Anvil Born (2) → Miner's Grip (3) |
-| Runesmith | Gear Trims (2) → Resonance (4) · Copy Templates (2) → Thrifty Hands (3) · Strip Curses (3) → Practised Hand (4) → Runeweaver (5) |
+| Enchanter | Second Look (2) → Resonance (4) · Overflow (2) → Unbind (3) · Strip Curses (3) → Patient Anvil (4) → Runeweaver (5) |
 | Harpooner | Wide Swing (2) → Shield Breaker (3) → Storm Call (5) · Sure Throw (2) → Returning (3) → Drag (4) · Diver (3) → Tide-born (4) |
-| Fisher | Strong Line (2) → Wide Hook (3) → Trophy Fish (5) · Lucky Cast (2) → Double Catch (4) · Thrifty Bait (3) → Sea Legs (4) |
-| Cook | Shared Table (2) → Warming Meal (3) → Feast (5) · Green Thumb (2) → Reaper (3) → Rich Harvest (4) · Good Oven (2) → Iron Stomach (4) |
-| Traveller | Long Stride (2) → Sure Step (3) → Trailblazer (5) · Rider (2) → Soft Landing (4) · Any Road (3) → Field Rest (4) |
 
 Hawk Eye needs all 4 points down one line, and Runeweaver needs 3.
 
@@ -123,9 +117,9 @@ Levels 1 and 2 can reach ★★, level 3 ★★★ and level 4 ★★★★. A s
 | Long-shafted | +0.25 to 0.75 blocks of reach | rare |
 | Jousting | +8 to 24% damage from a charge | rare |
 
-### Runesmith
+### Enchanter
 
-Anyone can enchant to level I. A Runesmith stacks templates on gear at the trim table (sneak and right-click an enchanting table): each template adds trim points, from 1 at level 1 to 3 at level 5, and every whole point is a level up to the trim cap, III for Sharpness, Power and Protection. Runesmiths also copy templates and strip curses. See [Enchanting and class scrolls](enchanting.md) for caps, templates and the skill tree.
+Gets every level the enchanting table offers, where others get level I, and is the only one who can combine two items in an anvil. Further along the tree: new offers for a level and a lapis, one more enchantment now and then, moving an enchantment to a book, and cheaper anvils. See [Enchanting and class scrolls](enchanting.md).
 
 ### Harpooner
 
@@ -136,31 +130,15 @@ Tridents and harpoons strike as fast as a sword: 1.6 swings a second instead of 
 - **Sure Throw**: throws deal 15% more. **Returning**: the trident flies back without Loyalty. **Drag**: a throw pulls its target to you.
 - **Diver**: faster swimming, longer breath. **Tide-born**: 15% more damage while you're in water or rain.
 
-### Fisher
-
-Fish bite 4% sooner per level. The tree makes the line stronger, the hook zone in the fight 20% wider, fish bigger and luck better, and gives a 20% chance of a second fish. With Thrifty Bait half the bait stays on the hook.
-
-### Cook
-
-Food fills a Cook 10% more per level.
-
-- **Shared Table**: a cooked meal also gives 3 hunger points to everyone within 6 blocks. **Warming Meal**: it gives you 10 seconds of Regeneration. **Feast**: the warmth reaches everyone near, with two extra hearts for a minute. Once in 45 seconds. A meal is any food worth 5 hunger points or more.
-- **Green Thumb** and **Rich Harvest**: 25% each for one more from a ripe crop, regional crops included. **Reaper**: right-click ripe wheat, carrots, potatoes, beetroot or nether wart to gather and replant.
-- **Good Oven**: 15% more food out of a furnace. **Iron Stomach**: food never gives Hunger, Poison or Nausea, and one extra heart.
-
-### Traveller
-
-Walking, sprinting, swimming and jumping cost 10% less hunger per level.
-
-- **Long Stride**: 6% faster. **Sure Step**: walk up full blocks. **Trailblazer**: after 10 seconds of sprinting, 15% faster until you stop.
-- **Rider**: animals you ride go 15% faster. **Soft Landing**: three more blocks of safe fall and 30% less damage from the rest.
-- **Any Road**: soul sand and honey hardly slow you. **Field Rest**: stand still for 4 seconds, 10 seconds after the last damage, and you heal a quarter of a heart a second.
+!!! note "Fisher, Cook and Traveller"
+    These three classes were removed, because [country paths](paths.md) cover the same ground. If you had one, you are asked to pick another when you join: `/skills class choose <class>`. Your level and XP stay.
 
 ## Commands
 
 | Command | What it does |
 |---|---|
 | `/skills class` | Open the class menu |
+| `/skills class choose <class>` | Pick a class if yours was removed |
 | `/skills class remove` | Forget your class |
 | `/skills stance [assault\|guard]` | Show or switch the Warrior stance (level 3) |
 | `/skills tree`, `/skills learn <skill>`, `/skills tree reset` | The skill tree in chat |
@@ -169,7 +147,7 @@ Walking, sprinting, swimming and jumping cost 10% less hunger per level.
 
 ## See also
 
-- [Enchanting and class scrolls](enchanting.md): caps, templates, the trim table and where scrolls drop
+- [Enchanting and class scrolls](enchanting.md): who gets which level, and where books and scrolls drop
 - [Ores and equipment](ores-and-equipment.md)
 - [Countries and eras](countries.md)
 - Source: [ucucraft-skills](https://github.com/ucucraft/ucucraft-skills)

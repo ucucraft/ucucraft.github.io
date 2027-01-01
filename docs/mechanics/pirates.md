@@ -29,6 +29,10 @@ See every pirate ship and crew in 3D under [Ships](../ships/index.md) and [Pirat
 
 Crews weigh both hulls, both crews and their speed: a strong, fast crew of yours makes them board sooner.
 
+## The coffer
+
+Every pirate ship holds at least one **Mending** book: two on a xebec or brig, three on the galleon. Many also carry another book that no enchanting table gives. See [Books the table never gives](enchanting.md#books-the-table-never-gives).
+
 ## Capturing a ship
 
 Don't sink the ship: you can only capture one that is still afloat, and sinking it loses half the loot.

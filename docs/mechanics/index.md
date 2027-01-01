@@ -68,7 +68,7 @@ How the Sundered Sea works, one page per system. Every player command is listed 
 
 - [Skills and professions](skills.md)
 
-    Five classes, levels capped by your era, and skill trees
+    Six classes, levels capped by your era, and skill trees
 
 - [Fishing](fishing.md)
 
