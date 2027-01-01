@@ -19,7 +19,7 @@ You earn class XP only from your own class's work. Each gain shows on the action
 | Warrior | Killing hostile mobs by hand (4) |
 | Hunter | Killing hostile mobs or wild animals with your own arrows (4), reforging a bow (25) |
 | Thief | Picking a lock (15), picking a pocket (20), killing a hostile mob by hand while sneaking (3) |
-| Blacksmith | Forging a modifier with the hammer (25), clearing a bad modifier (10) |
+| Blacksmith | Forging a modifier with the hammer (25), clearing a bad modifier (10), repairing gear that is at least 25% worn (8) |
 | Enchanter | Enchanting at the table (6, 12 or 18 by the button), putting a book on gear in an anvil (8), moving an enchantment to a book (5), stripping a curse (15) |
 | Harpooner | Killing hostile mobs with a trident or harpoon, in the hand or thrown (4) |
 
@@ -100,6 +100,8 @@ Craft a reusable hammer from five iron ingots and two sticks: three ingots on to
 | 90 | ★★★★ |
 
 Levels 1 and 2 can reach ★★, level 3 ★★★ and level 4 ★★★★. A score of 90 is a masterpiece: one star beyond your level. Each item takes five forges, and one is spent when you start. Forging the same modifier again for more stars never costs the ones you have. A strike on a debuffed item clears the debuff instead. Anyone can use the finished gear, and its description names the smith who forged it last.
+
+**Repair worn gear.** The first line of the forge window mends the piece with its own material, such as diamonds for a diamond pickaxe: two if it is about to break, one if it is half worn or less. The same four strikes decide how much of the wear goes, from 40% if you miss them all to all of it for a perfect score. It spends no forge and no experience levels, and the modifier and enchantments stay. Gear with no forges left can be repaired too. Tridents can't.
 
 **Gear you craft is better.** Weapons, spears, tools and armour a Blacksmith crafts get 2.5% more at level 1, then 5, 7.5, 10 and 15% at level 5: damage, digging speed, protection and durability. It stays through every forge and works for whoever uses the piece.
 
