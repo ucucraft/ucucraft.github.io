@@ -6,12 +6,12 @@ Every country walks one of five paths: War, Shadows, Industry, Trade or Diplomac
 
 - **Look first.** Open `/country`, then Paths, and click any path to see its whole tree. Click a node to read what it gives. The row at the bottom shows the path's three era perks. You don't need to have chosen the path, or even to be in a country. In chat, use `/path info <path>`.
 - **Choose the path.** The country's leader presses Choose over the tree, or uses `/path choose <path>`.
-- **Earn points.** Your country gets a path point at the Copper Age and one more at every era after it, ten by the Netherite Age.
-- **Climb.** The first node opens at the Copper Age. Each of the three branches begins with one node at the Iron Age, splits into two routes (Golden and Diamond Ages), and ends in a capstone at the Netherite Age that either route opens. A node needs its era, a point to spend, and the node before it. Its buffs go to every citizen, or to the country itself for things like land and era costs.
+- **Earn points.** Your country gets a path point at the Copper, Iron, Golden, Gunpowder, Diamond, Relic and Netherite Ages, seven in all.
+- **Climb.** The first node opens at the Copper Age, and each of the three branches begins at the Iron Age. From there every branch goes its own way: some run on to a capstone at the Netherite Age, some end early, some skip an era. A node needs its era, a point to spend, and the node it grows from. Its buffs go to every citizen, or to the country itself for things like land and era costs.
 - **Pick.** The leader clicks a node on the country's tree and presses Pick, or uses `/path pick <node>`.
-- **One capstone.** A country can hold only one of its path's three capstones.
-- **Build your own way.** Ten points fill the first node and one whole branch (seven nodes) and leave three for another branch.
-- **The title.** Five nodes in one branch earn that branch's name as the country's title, for example *Vanguard*. It is announced to the server.
+- **One capstone.** Each path has two capstones, and a country can hold only one of them.
+- **Build your own way.** A tree has 12 to 14 nodes, so seven points buy about half of it.
+- **The title.** Three nodes in one branch earn that branch's name as the country's title, for example *Vanguard*. It is announced to the server.
 - **Changing your mind.** `/path respec` clears every node and gives the points back. It is free once after each of the Copper, Iron, Golden, Diamond and Netherite Ages your country reaches; otherwise it costs 8 diamonds and can be done once a day. It is never possible while your country is at war, or while a war declared on it is waiting to start.
 - **Changing the path.** Craft a **Path Charter** from two trial keys, a herald's sigil, an oak gall, paper and amethyst (or sculk ichor and serpent scale in place of the keys and paper). The leader right-clicks it twice: the country leaves its path and gets every point back to choose again. Sneaking, it only takes the picks back. It doesn't work at war or during a raid.
 
@@ -22,7 +22,7 @@ Every country walks one of five paths: War, Shadows, Industry, Trade or Diplomac
 
 ## Abilities
 
-Some nodes give an ability, used with `/path use <ability>`. Abilities that only buff you (Charge, Hunt, Ambush, Ghost, Riptide Run) cool down for each citizen separately. The others cool down for the whole country.
+Some nodes give an ability, used with `/path use <ability>`. Abilities that only buff you (Charge, Ambush, Ghost, Riptide Run) cool down for each citizen separately. The others cool down for the whole country.
 
 ## Nomads and raiders
 
@@ -34,11 +34,11 @@ Countries on the **Path of War** live on the move, from the Copper Age on:
 
 ## War notice
 
-A country with the Diplomacy path's **Neutral** branch gets notice before a war on it begins: 12 hours from Formal Notice, 24 from Long Notice. The war is announced at once but starts only when the notice runs out, and the two countries can still sign peace with `/country peace` in the meantime.
+A country with the Diplomacy path's **Neutral** branch gets notice before a war on it begins: 12 hours, from Formal Notice. The war is announced at once but starts only when the notice runs out, and the two countries can still sign peace with `/country peace` in the meantime.
 
 ## The paths
 
-Numbers here come straight from the server's configuration. In each branch, a cell with two nodes holds both routes: the top node leads to the top node of the next era, the bottom one to the bottom one.
+Numbers here come straight from the server's configuration. In each branch, each node names the one it grows from, unless that is the branch's first.
 
 {{path-trees}}
 

@@ -88,7 +88,9 @@ On another country's land, its citizens normally get an anonymous "someone is in
 
 Craft a reusable hammer from five iron ingots and two sticks: three ingots on top, ingot–stick–ingot in the middle, a stick in the bottom centre. Hold a weapon, spear, tool or armour piece in the main hand and the hammer in the off hand, then sneak and right-click an anvil.
 
-**Hammering is a game of four strikes.** A marker runs along the bar above your hotbar. Left-click while it is on the orange zone for a good strike, on the yellow middle for a perfect one. The zone shrinks and the marker speeds up. The better you strike, the more stars:
+**Pick what you want.** The forge window shows every modifier for that piece, what each star gives and what it takes. You always get the one you pick: common ones from level 1, uncommon from level 2, rare from level 3. Or trust to luck, which can bring any of them at any level, but never the one the item has.
+
+**Hammering is a game of four strikes.** A white marker runs along a bar in the middle of the screen. Left-click while it is on the orange zone for a good strike, on the yellow middle for a perfect one. The zone shrinks and the marker speeds up. The better you strike, the more stars:
 
 | Score | Stars |
 |---|---|
@@ -97,15 +99,17 @@ Craft a reusable hammer from five iron ingots and two sticks: three ingots on to
 | 70 | ★★★ |
 | 90 | ★★★★ |
 
-Levels 1 and 2 can reach ★★, level 3 ★★★ and level 4 ★★★★. A score of 90 is a masterpiece: one star beyond your level. Which modifier you get is luck, but never the one the item has already. Each item takes five forges, and one is spent when you start. A strike on a debuffed item clears the debuff instead. Anyone can use the finished gear, and its description names the smith who forged it last.
+Levels 1 and 2 can reach ★★, level 3 ★★★ and level 4 ★★★★. A score of 90 is a masterpiece: one star beyond your level. Each item takes five forges, and one is spent when you start. Forging the same modifier again for more stars never costs the ones you have. A strike on a debuffed item clears the debuff instead. Anyone can use the finished gear, and its description names the smith who forged it last.
+
+**Gear you craft is better.** Weapons, spears, tools and armour a Blacksmith crafts get 2.5% more at level 1, then 5, 7.5, 10 and 15% at level 5: damage, digging speed, protection and durability. It stays through every forge and works for whoever uses the piece.
 
 | Gear | Modifiers, at ★★★★ |
 |---|---|
-| Weapons | damage +1.8 or +2.3, attack speed +0.4, reach +0.55 blocks, stronger sweeps, more knockback |
-| Tools | digging 35% faster, reach +2 blocks, faster digging under water, walking 18% faster, faster swings and digging |
-| Armour, each piece | armour +1.2, health +2, walking 6% faster, softer falls, less knockback, better diving, shorter burning, faster sneaking |
+| Weapons | damage +2.1 or +2.8, attack speed +0.5, reach +0.65 blocks, stronger sweeps, more knockback, 45% less wear |
+| Tools | digging 40% faster, reach +2 blocks, a 20% chance of one more from ores, 45% less wear, walking 18% faster, faster swings with 27% faster digging, faster digging under water |
+| Armour, each piece | armour +1.4, health +2, walking 6% faster, melee damage +0.45, digging 6% faster, 45% less wear. Softer falls, better diving and less knockback also add armour; shorter burning adds toughness; faster sneaking adds walking speed |
 
-**Spears** have seven modifiers of their own, from one star to four:
+**Spears** have seven modifiers of their own, from one star to four, and can also get the one for less wear:
 
 | Modifier | What it does | How often |
 |---|---|---|

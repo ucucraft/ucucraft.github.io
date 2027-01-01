@@ -38,19 +38,19 @@ These strike one place at a time. Chat announces them, and `/climate` shows what
 
 ## Invasions
 
-Very rarely, an army marches on a country. It can only happen from the Foundry Age on, while at least two citizens are at home, and never twice within three days. A warning comes first, then five waves with a bar at the top of the screen, and a warlord at the end.
+Very rarely, an army marches on a country. It can only happen from the Foundry Age on, while at least two citizens are at home, and never twice within three days. A warning comes first. Then mobs come from every side, squad after squad, until you have killed enough of them: **160 for two defenders, 40 more for each one after that**. The bar at the top of the screen shows how much of the army is beaten. The fuller it is, the stronger the mobs that come, and at the end you face the warlord. Kill it and the rest run. You have half an hour, and the army also leaves when nobody is home for two minutes.
 
 | Invasion | Extra reward |
 |---|---|
-| Frost | Frost Walker book, 50% |
-| Black Sails | Mending book, 60% |
-| Insects | Swift Sneak book, 40% |
-| Ember | Soul Speed book, 50% |
-| Stone | Wind Burst book, 40% |
+| Frost | Frost Walker book, 15% |
+| Black Sails | Mending book, 10% |
+| Insects | Swift Sneak book, 15% |
+| Ember | Soul Speed book, 15% |
+| Stone | Wind Burst book, 12% |
 | Tide | Treasures of the sea |
-| Blood | Mending book, 50% |
+| Blood | Mending book, 10% |
 
-Everyone who defended is paid: a herald's sigil, sometimes a Mending book, and the invasion's own rewards. Invaders don't break your blocks. Want one now? Sneak and right-click with a [War Banner](ores-and-equipment.md#tools-from-mob-drops) on your own land.
+Everyone who defended is paid emeralds, gold and experience, and with some luck an item or two from the invaders, a herald's sigil (20%) or a Mending book (6%). The stronger you are the better the chances, up to twice as good. Invaders don't break your blocks, don't burn by day and don't appear on roofs. Want one now? Sneak and right-click with a [War Banner](ores-and-equipment.md#tools-from-mob-drops) on your own land.
 
 ## Event finds
 
